@@ -1,4 +1,4 @@
-name: Deploy Hugo site to GitHub Pages
+name: Build and publish Hugo site
 
 on:
   push:
@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -21,39 +19,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Bootstrap source (first run only)
-        env:
-          SOURCE_ZIP_URL: https://aka.doubaocdn.com/s/rcJ025PuAG
-        run: |
-          set -u
-          if [ -f hugo.toml ]; then
-            echo "Site source already present, skipping bootstrap."
-            exit 0
-          fi
-          if ! curl -fsSL --retry 2 --connect-timeout 20 --max-time 120 -o "$RUNNER_TEMP/site-source.zip" "$SOURCE_ZIP_URL"; then
-            code=$(curl -sSL -o /dev/null -w '%{http_code}' --connect-timeout 20 --max-time 40 "$SOURCE_ZIP_URL" || true)
-            echo "::error title=curl failed::SOURCE_ZIP_URL returned http=$code"
-            exit 1
-          fi
-          echo "Downloaded source zip: $(stat -c%s "$RUNNER_TEMP/site-source.zip") bytes"
-          if ! python3 -m zipfile -e "$RUNNER_TEMP/site-source.zip" .; then
-            echo "::error title=unzip failed::could not extract source zip"
-            exit 1
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if ! git diff --cached --quiet; then
-            if ! git commit -m "chore: initialize site source"; then
-              echo "::error title=commit failed::git commit returned non-zero"
-              exit 1
-            fi
-            if ! git push origin HEAD:main; then
-              echo "::error title=push failed::git push returned non-zero"
-              exit 1
-            fi
-          fi
-
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
@@ -63,45 +28,25 @@ jobs:
       - name: Fetch Stack theme
         run: |
           set -euo pipefail
-          git clone --depth 1 https://github.com/CaiJimmy/hugo-theme-stack.git themes/stack
-
-      - name: Build site
-        run: hugo --minify --gc
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
-      - name: Set Pages source to GitHub Actions
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          status=$(curl -sS -o /tmp/pages-update.json -w '%{http_code}' -X PUT \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            "https://api.github.com/repos/${{ github.repository }}/pages" \
-            -d '{"build_type":"workflow"}')
-          echo "Pages update HTTP status: $status"
-          if [ "$status" != "204" ] && [ "$status" != "200" ]; then
-            cat /tmp/pages-update.json || true
-            echo "::error title=Pages source update failed::http=$status"
-            exit 1
+          if [ ! -d themes/stack ]; then
+            git clone --depth 1 https://github.com/CaiJimmy/hugo-theme-stack.git themes/stack
           fi
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./public
+      - name: Build site
+        run: hugo --minify --gc --destination public
 
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Publish built site to repository root
+        run: |
+          set -euo pipefail
+          touch public/.nojekyll
+          cp -a public/. .
+          printf '\npublic/\nthemes/\nresources/\n' >> .git/info/exclude
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "build: publish Hugo site"
+            git push origin HEAD:main
+          else
+            echo "No changes to publish."
+          fi
