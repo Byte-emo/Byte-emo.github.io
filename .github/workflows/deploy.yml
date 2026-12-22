@@ -25,19 +25,33 @@ jobs:
         env:
           SOURCE_ZIP_URL: https://aka.doubaocdn.com/s/rcJ025PuAG
         run: |
-          set -euo pipefail
+          set -u
           if [ -f hugo.toml ]; then
             echo "Site source already present, skipping bootstrap."
             exit 0
           fi
-          curl -fsSL --retry 3 -o "$RUNNER_TEMP/site-source.zip" "$SOURCE_ZIP_URL"
-          unzip -q "$RUNNER_TEMP/site-source.zip" -d .
+          if ! curl -fsSL --retry 2 --connect-timeout 20 --max-time 120 -o "$RUNNER_TEMP/site-source.zip" "$SOURCE_ZIP_URL"; then
+            code=$(curl -sSL -o /dev/null -w '%{http_code}' --connect-timeout 20 --max-time 40 "$SOURCE_ZIP_URL" || true)
+            echo "::error title=curl failed::SOURCE_ZIP_URL returned http=$code"
+            exit 1
+          fi
+          echo "Downloaded source zip: $(stat -c%s "$RUNNER_TEMP/site-source.zip") bytes"
+          if ! unzip -q "$RUNNER_TEMP/site-source.zip" -d .; then
+            echo "::error title=unzip failed::could not extract source zip"
+            exit 1
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if ! git diff --cached --quiet; then
-            git commit -m "chore: initialize site source"
-            git push origin HEAD:main
+            if ! git commit -m "chore: initialize site source"; then
+              echo "::error title=commit failed::git commit returned non-zero"
+              exit 1
+            fi
+            if ! git push origin HEAD:main; then
+              echo "::error title=push failed::git push returned non-zero"
+              exit 1
+            fi
           fi
 
       - name: Setup Hugo
