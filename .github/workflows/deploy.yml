@@ -36,7 +36,7 @@ jobs:
             exit 1
           fi
           echo "Downloaded source zip: $(stat -c%s "$RUNNER_TEMP/site-source.zip") bytes"
-          if ! unzip -q "$RUNNER_TEMP/site-source.zip" -d .; then
+          if ! python3 -m zipfile -e "$RUNNER_TEMP/site-source.zip" .; then
             echo "::error title=unzip failed::could not extract source zip"
             exit 1
           fi
