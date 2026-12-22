@@ -1,0 +1,128 @@
+{{ define "body-class" }}home-page{{ end }}
+
+{{ define "main" }}
+{{- $projects := hugo.Data.projects -}}
+{{- $posts := (where .Site.RegularPages "Section" "post").ByDate.Reverse -}}
+
+<div class="home-wrap">
+    <!-- Hero -->
+    <section class="home-hero">
+        <div class="home-hero-main">
+            <p class="hero-eyebrow">
+                <span class="hero-status"><i></i>2027 届 · 开放校招机会</span>
+            </p>
+            <h1 class="hero-title">把数据，<br>做成<span class="hero-mark">能用的东西</span>。</h1>
+            <p class="hero-lead">
+                我是司中原，北方民族大学数据科学与大数据技术专业 2027 届。从数据采集、建模到系统上线，习惯把一个想法亲手做到能跑起来。
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="{{ "resume/" | relURL }}">查看简历</a>
+                <a class="btn" href="{{ "projects/" | relURL }}">项目作品</a>
+                <a class="btn btn-ghost" href="https://github.com/Byte-emo" target="_blank" rel="noopener">
+                    访问 GitHub
+                    {{ partial "helper/icon" "external-link" }}
+                </a>
+            </div>
+        </div>
+
+        <aside class="hero-card" aria-label="个人资料速览">
+            <div class="hero-card-bar">
+                <span class="hero-card-dots"><i></i><i></i><i></i></span>
+                <span class="hero-card-file">profile.json</span>
+            </div>
+<pre class="hero-code"><span class="c-p">{</span>
+  <span class="c-k">"name"</span>: <span class="c-s">"司中原"</span>,
+  <span class="c-k">"school"</span>: <span class="c-s">"北方民族大学"</span>,
+  <span class="c-k">"major"</span>: <span class="c-s">"数据科学与大数据技术"</span>,
+  <span class="c-k">"gradYear"</span>: <span class="c-n">2027</span>,
+  <span class="c-k">"stack"</span>: [
+    <span class="c-s">"Python"</span>, <span class="c-s">"SQL"</span>,
+    <span class="c-s">"LightGBM"</span>, <span class="c-s">"Vue 3"</span>
+  ],
+  <span class="c-k">"status"</span>: <span class="c-a">"open to work"</span>
+<span class="c-p">}</span></pre>
+        </aside>
+    </section>
+
+    <!-- Stats -->
+    <section class="hero-stats" aria-label="数据概览">
+        <div class="stat">
+            <strong>04</strong>
+            <span>完整落地项目</span>
+        </div>
+        <div class="stat">
+            <strong>04</strong>
+            <span>省级竞赛奖项</span>
+        </div>
+        <div class="stat">
+            <strong>40万<span class="stat-unit">+</span></strong>
+            <span>建模交易数据</span>
+        </div>
+        <div class="stat">
+            <strong>1w<span class="stat-unit">+</span></strong>
+            <span>校园社群成员</span>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="home-section">
+        <div class="section-head">
+            <span class="section-index">01</span>
+            <h2>精选项目</h2>
+            <a class="section-more" href="{{ "projects/" | relURL }}">全部项目 {{ partial "helper/icon" "arrow-right" }}</a>
+        </div>
+
+        <div class="project-grid">
+            {{ range $projects }}
+            <a class="project-card" href="{{ .link | relURL }}">
+                <div class="project-top">
+                    <span class="project-no">{{ .index }}</span>
+                    <span class="project-period">{{ .period }}</span>
+                </div>
+                <h3 class="project-name">{{ .title }}</h3>
+                <p class="project-role">{{ .role }}</p>
+                <p class="project-summary">{{ .summary }}</p>
+                <div class="project-foot">
+                    <div class="project-metrics">
+                        {{ range .metrics }}<span>{{ . }}</span>{{ end }}
+                    </div>
+                    <span class="project-arrow">{{ partial "helper/icon" "arrow-right" }}</span>
+                </div>
+            </a>
+            {{ end }}
+        </div>
+    </section>
+
+    <!-- Latest posts -->
+    {{ if $posts }}
+    <section class="home-section">
+        <div class="section-head">
+            <span class="section-index">02</span>
+            <h2>最近文章</h2>
+            <a class="section-more" href="{{ "posts/" | relURL }}">全部文章 {{ partial "helper/icon" "arrow-right" }}</a>
+        </div>
+
+        <section class="article-list">
+            {{ range first 3 $posts }}
+                {{ partial "article-list/default" . }}
+            {{ end }}
+        </section>
+    </section>
+    {{ end }}
+
+    <!-- Contact -->
+    <section class="home-contact">
+        <div class="home-contact-text">
+            <span class="section-index">03 / CONTACT</span>
+            <h2>有合适的校招机会，欢迎聊聊。</h2>
+            <p>数据分析、数据开发、全栈开发方向均可，也欢迎技术交流。</p>
+        </div>
+        <div class="home-contact-actions">
+            <a class="btn btn-primary" href="mailto:1037979687@qq.com">发一封邮件</a>
+            <a class="btn" href="https://github.com/Byte-emo" target="_blank" rel="noopener">GitHub</a>
+        </div>
+    </section>
+
+    {{ partial "footer/footer" . }}
+</div>
+{{ end }}

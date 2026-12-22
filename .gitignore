@@ -1,0 +1,7 @@
+# Hugo 构建产物与缓存
+public/
+resources/
+.hugo_build.lock
+
+# 构建时自动拉取的主题
+themes/

@@ -1,0 +1,122 @@
+# 站点基础配置
+baseURL = "https://byte-emo.github.io/"
+locale = "zh-cn"
+title = "司中原"
+theme = "stack"
+enableRobotsTXT = true
+hasCJKLanguage = true
+
+defaultContentLanguage = "zh"
+
+# 构建时忽略草稿与未来文章
+buildDrafts = false
+buildFuture = false
+
+[pagination]
+  pagerSize = 5
+
+[permalinks]
+  post = "/posts/:slug/"
+  page = "/:slug/"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+
+[params]
+  mainSections = ["post"]
+  rssFullContent = true
+  favicon = "/img/favicon.svg"
+  description = "司中原的个人主页与简历：数据科学与大数据技术专业，2027 届，专注于数据分析、机器学习与全栈开发。"
+
+  [params.footer]
+    since = 2024
+    customText = "司中原 · 数据科学与大数据技术"
+
+  [params.sidebar]
+    emoji = ""
+    subtitle = "数据科学与大数据技术 · 2027 届"
+    avatar = "/img/avatar-square.jpg"
+    compact = false
+
+  [params.article]
+    toc = true
+    readingTime = true
+    headingAnchor = false
+    math = false
+
+    [params.article.list]
+      showTags = true
+
+    [params.article.license]
+      enabled = false
+
+  [params.colorScheme]
+    toggle = true
+    default = "dark"
+
+  [params.widgets]
+    homepage = []
+    page = [
+      { type = "toc" },
+    ]
+
+  [params.comments]
+    enabled = false
+
+  [params.cookies]
+    enabled = false
+
+# 左侧导航
+[[menu.main]]
+  identifier = "home"
+  name = "首页"
+  url = "/"
+  weight = 1
+  [menu.main.params]
+    icon = "home"
+
+[[menu.main]]
+  identifier = "projects"
+  name = "项目"
+  url = "/projects/"
+  weight = 2
+  [menu.main.params]
+    icon = "code"
+
+[[menu.main]]
+  identifier = "resume"
+  name = "简历"
+  url = "/resume/"
+  weight = 3
+  [menu.main.params]
+    icon = "file-text"
+
+[[menu.main]]
+  identifier = "posts"
+  name = "文章"
+  url = "/posts/"
+  weight = 4
+  [menu.main.params]
+    icon = "archives"
+
+# 社交链接
+[[menu.social]]
+  identifier = "github"
+  name = "GitHub"
+  url = "https://github.com/Byte-emo"
+  weight = 1
+  [menu.social.params]
+    icon = "brand-github"
+    newTab = true
+
+[[menu.social]]
+  identifier = "email"
+  name = "邮箱"
+  url = "mailto:1037979687@qq.com"
+  weight = 2
+  [menu.social.params]
+    icon = "mail"

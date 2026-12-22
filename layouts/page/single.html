@@ -1,0 +1,17 @@
+{{ define "body-class" }}article-page custom-page-body{{ end }}
+
+{{ define "main" }}
+<article class="main-article custom-page">
+    <header class="custom-page-head">
+        {{ with .Params.eyebrow }}<span class="page-eyebrow">{{ . }}</span>{{ end }}
+        <h1 class="custom-page-title">{{ .Title }}</h1>
+        {{ with .Description }}<p class="custom-page-desc">{{ . }}</p>{{ end }}
+    </header>
+
+    <section class="article-content custom-page-content">
+        {{ .Content | safeHTML }}
+    </section>
+
+    {{ partialCached "footer/footer" . }}
+</article>
+{{ end }}

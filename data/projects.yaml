@@ -1,0 +1,44 @@
+# 首页精选项目
+- index: "01"
+  title: "智慧养老服务平台"
+  role: "项目负责人 · 全栈开发"
+  period: "2026.03 — 至今"
+  summary: "从 0 到 1 完成需求分析、架构设计、开发与上线，平台已部署在阿里云 ECS，覆盖服务下单、认证考试、信用分、订单竞价与资金托管。"
+  metrics:
+    - "20+ 数据表"
+    - "15+ 业务模块"
+    - "已上线"
+  link: "/posts/smart-elderly-care/"
+
+- index: "02"
+  title: "二手车价格预测建模"
+  role: "项目负责人 · 机器学习"
+  period: "2024.11 — 2026.04"
+  summary: "基于 40 万+ 条真实交易数据完成清洗、特征工程与模型融合，并用 Flask 搭建带置信区间与因素可视化的在线估价系统。"
+  metrics:
+    - "40万+ 数据"
+    - "60 个核心特征"
+    - "6 个基线对比"
+  link: "/posts/used-car-price-prediction/"
+
+- index: "03"
+  title: "文献批量获取工具集"
+  role: "独立开发 · 自动化"
+  period: "2026.05"
+  summary: "面向知网与维普的文献批量获取工具：多关键词检索、PDF/CAJ 自动下载、无权限跳过、元数据归档，支持滑块识别与断点续爬。"
+  metrics:
+    - "1000+ 文献"
+    - "效率 10 倍+"
+    - "双仓库开源"
+  link: "/posts/literature-spider/"
+
+- index: "04"
+  title: "「明译快道」翻译服务平台"
+  role: "项目负责人 · 全栈开发"
+  period: "2026.05 — 2026.06"
+  summary: "Spring Boot 后端 + uni-app 微信小程序 + Vue 3 管理后台，覆盖文本、文件、语音 3 类翻译服务与完整订单、退款、调度流程。"
+  metrics:
+    - "117 个接口"
+    - "15+ 数据表"
+    - "3 类翻译"
+  link: "/posts/mingyi-translation-platform/"
