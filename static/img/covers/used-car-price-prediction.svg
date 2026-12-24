@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="二手车价格预测模型示意">
+  <rect width="1600" height="1100" fill="#F1EEE6"/>
+  <g stroke="#DAD3C5" stroke-width="1">
+    <path d="M0 128H1600M0 972H1600M112 0V1100M1488 0V1100"/>
+  </g>
+  <text x="112" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 02</text>
+  <text x="1488" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">MACHINE LEARNING</text>
+
+  <!-- left copy & metrics -->
+  <text x="112" y="204" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="58" font-weight="700" fill="#1C1A15">二手车价格预测</text>
+  <text x="112" y="252" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" fill="#6E685D">40 万+ 条真实交易数据 · 特征工程 · 模型融合</text>
+  <rect x="112" y="296" width="74" height="5" fill="#2563EB"/>
+
+  <g>
+    <text x="112" y="464" font-family="'Fraunces','Georgia',serif" font-size="132" font-weight="600" fill="#1C1A15">R²</text>
+    <text x="302" y="464" font-family="'Fraunces','Georgia',serif" font-size="132" font-weight="600" fill="#2563EB">0.90</text>
+    <text x="116" y="518" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" fill="#6E685D">测试集拟合优度</text>
+  </g>
+  <line x1="112" y1="560" x2="704" y2="560" stroke="#D8D1C2" stroke-width="2"/>
+  <g>
+    <text x="112" y="644" font-family="'Fraunces','Georgia',serif" font-size="76" font-weight="600" fill="#1C1A15">12,600</text>
+    <text x="458" y="644" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="28" font-weight="700" fill="#6E685D">元</text>
+    <text x="116" y="690" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" fill="#6E685D">测试集平均绝对误差 MAE</text>
+  </g>
+
+  <!-- car line illustration -->
+  <g transform="translate(112 760)">
+    <path d="M12 118 C12 92 36 82 70 80 L156 74 C198 42 242 34 300 34 L396 34 C456 34 500 52 548 84 L614 94 C654 100 674 112 676 138 L676 156 L592 156 C590 126 566 106 536 106 C506 106 482 126 480 156 L224 156 C222 126 198 106 168 106 C138 106 114 126 112 156 L12 156 Z" fill="#FAF8F3" stroke="#1C1A15" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M194 74 C244 46 330 42 396 44 L474 44 L560 84 L194 84 Z" fill="#DDE8FF" stroke="#1C1A15" stroke-width="6" stroke-linejoin="round"/>
+    <line x1="374" y1="44" x2="374" y2="84" stroke="#1C1A15" stroke-width="6"/>
+    <line x1="224" y1="102" x2="224" y2="156" stroke="#1C1A15" stroke-width="6"/>
+    <circle cx="168" cy="156" r="42" fill="#1C1A15"/><circle cx="168" cy="156" r="17" fill="#F1EEE6"/>
+    <circle cx="536" cy="156" r="42" fill="#1C1A15"/><circle cx="536" cy="156" r="17" fill="#F1EEE6"/>
+    <rect x="34" y="102" width="34" height="16" rx="8" fill="#2563EB"/>
+  </g>
+
+  <!-- chart card -->
+  <rect x="790" y="160" width="700" height="760" rx="18" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="2"/>
+  <text x="838" y="220" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="28" font-weight="700" fill="#1C1A15">预测价格 vs 实际价格</text>
+  <rect x="1330" y="190" width="114" height="38" rx="19" fill="#E8F0FF"/>
+  <text x="1387" y="215" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#2563EB">LightGBM</text>
+
+  <!-- axes -->
+  <line x1="862" y1="306" x2="862" y2="820" stroke="#CFC8BA" stroke-width="2"/>
+  <line x1="862" y1="820" x2="1438" y2="820" stroke="#CFC8BA" stroke-width="2"/>
+  <g stroke="#EDE8DE" stroke-width="2">
+    <line x1="862" y1="718" x2="1438" y2="718"/>
+    <line x1="862" y1="616" x2="1438" y2="616"/>
+    <line x1="862" y1="514" x2="1438" y2="514"/>
+    <line x1="862" y1="412" x2="1438" y2="412"/>
+  </g>
+  <!-- confidence band lines -->
+  <path d="M900 762 L1430 360" stroke="#B9C8E8" stroke-width="2" stroke-dasharray="10 10"/>
+  <path d="M940 762 L1430 420" stroke="#B9C8E8" stroke-width="2" stroke-dasharray="10 10"/>
+  <!-- fitted curve -->
+  <path d="M900 768 C1080 660 1240 520 1420 376" fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+  <!-- scatter points -->
+  <g fill="#1C1A15">
+    <circle cx="930" cy="760" r="10"/><circle cx="978" cy="706" r="10"/><circle cx="1016" cy="692" r="10"/>
+    <circle cx="1064" cy="620" r="10"/><circle cx="1112" cy="654" r="10"/><circle cx="1162" cy="542" r="10"/>
+    <circle cx="1214" cy="560" r="10"/><circle cx="1260" cy="456" r="10"/><circle cx="1310" cy="500" r="10"/>
+    <circle cx="1364" cy="414" r="10"/><circle cx="1402" cy="438" r="10"/>
+  </g>
+  <g fill="#2563EB">
+    <circle cx="950" cy="738" r="10"/><circle cx="1002" cy="672" r="10"/><circle cx="1088" cy="636" r="10"/>
+    <circle cx="1140" cy="588" r="10"/><circle cx="1188" cy="526" r="10"/><circle cx="1238" cy="516" r="10"/>
+    <circle cx="1284" cy="478" r="10"/><circle cx="1338" cy="434" r="10"/>
+  </g>
+  <text x="1438" y="862" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#8B8478">实际成交价 →</text>
+  <text x="870" y="336" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#8B8478">预测价 ↑</text>
+
+  <!-- bottom chips -->
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="600">
+    <rect x="112" y="986" width="250" height="48" rx="24" fill="#FAF8F3" stroke="#D8D1C2"/>
+    <text x="237" y="1017" text-anchor="middle" fill="#55504A">40 万+ 条交易数据</text>
+    <rect x="382" y="986" width="210" height="48" rx="24" fill="#FAF8F3" stroke="#D8D1C2"/>
+    <text x="487" y="1017" text-anchor="middle" fill="#55504A">60 个核心特征</text>
+    <rect x="612" y="986" width="196" height="48" rx="24" fill="#FAF8F3" stroke="#D8D1C2"/>
+    <text x="710" y="1017" text-anchor="middle" fill="#55504A">6 个基线模型</text>
+  </g>
+  <text x="1488" y="1020" text-anchor="end" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="26" font-weight="700" fill="#1C1A15">二手车价格预测建模及实现</text>
+</svg>

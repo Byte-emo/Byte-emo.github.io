@@ -1,0 +1,53 @@
+{{ define "body-class" }}subpage{{ end }}
+{{ define "main" }}
+<div class="container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/">← 返回首页</a>
+    <span class="divider" aria-hidden="true">/</span>
+    <span class="current">{{ .Title }}</span>
+  </nav>
+
+  <header class="page-header">
+    {{ with .Params.eyebrow }}<div class="page-eyebrow">{{ . }}</div>{{ end }}
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{ with .Description }}<p class="page-desc">{{ . }}</p>{{ end }}
+  </header>
+
+  <div class="projects-overview">
+    <div class="overview-cell">
+      <strong>04</strong>
+      <span>完整落地项目</span>
+    </div>
+    <div class="overview-cell">
+      <strong>02</strong>
+      <span>开源仓库</span>
+    </div>
+    <div class="overview-cell">
+      <strong>40万+</strong>
+      <span>建模数据量</span>
+    </div>
+    <div class="overview-cell">
+      <strong>117</strong>
+      <span>单项目接口数</span>
+    </div>
+  </div>
+
+  <section aria-label="全部项目">
+    <div class="pub-list">
+      {{ range hugo.Data.projects }}
+      {{ partial "project-item.html" . }}
+      {{ end }}
+    </div>
+  </section>
+
+  {{ with .Content }}
+  <div class="page-content projects-footnote-wrap">
+    {{ . }}
+  </div>
+  {{ end }}
+
+  <footer class="site-footer">
+    © 2026 司中原 · <a href="/">返回首页</a>
+  </footer>
+</div>
+{{ end }}

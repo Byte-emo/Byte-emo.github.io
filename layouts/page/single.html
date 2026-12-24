@@ -1,17 +1,24 @@
-{{ define "body-class" }}article-page custom-page-body{{ end }}
-
+{{ define "body-class" }}subpage{{ end }}
 {{ define "main" }}
-<article class="main-article custom-page">
-    <header class="custom-page-head">
-        {{ with .Params.eyebrow }}<span class="page-eyebrow">{{ . }}</span>{{ end }}
-        <h1 class="custom-page-title">{{ .Title }}</h1>
-        {{ with .Description }}<p class="custom-page-desc">{{ . }}</p>{{ end }}
-    </header>
+<div class="container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/">← 返回首页</a>
+    <span class="divider" aria-hidden="true">/</span>
+    <span class="current">{{ .Title }}</span>
+  </nav>
 
-    <section class="article-content custom-page-content">
-        {{ .Content | safeHTML }}
-    </section>
+  <header class="page-header">
+    {{ with .Params.eyebrow }}<div class="page-eyebrow">{{ . }}</div>{{ end }}
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{ with .Description }}<p class="page-desc">{{ . }}</p>{{ end }}
+  </header>
 
-    {{ partialCached "footer/footer" . }}
-</article>
+  <div class="page-content">
+    {{ .Content }}
+  </div>
+
+  <footer class="site-footer">
+    © 2026 司中原 · <a href="/">返回首页</a>
+  </footer>
+</div>
 {{ end }}

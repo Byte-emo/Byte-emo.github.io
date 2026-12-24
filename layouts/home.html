@@ -1,128 +1,166 @@
 {{ define "body-class" }}home-page{{ end }}
-
 {{ define "main" }}
-{{- $projects := hugo.Data.projects -}}
-{{- $posts := (where .Site.RegularPages "Section" "post").ByDate.Reverse -}}
+{{ $d := hugo.Data.homepage }}
+<div class="container">
 
-<div class="home-wrap">
-    <!-- Hero -->
-    <section class="home-hero">
-        <div class="home-hero-main">
-            <p class="hero-eyebrow">
-                <span class="hero-status"><i></i>2027 届 · 开放校招机会</span>
-            </p>
-            <h1 class="hero-title">把数据，<br>做成<span class="hero-mark">能用的东西</span>。</h1>
-            <p class="hero-lead">
-                我是司中原，北方民族大学数据科学与大数据技术专业 2027 届。从数据采集、建模到系统上线，习惯把一个想法亲手做到能跑起来。
-            </p>
-            <div class="hero-actions">
-                <a class="btn btn-primary" href="{{ "resume/" | relURL }}">查看简历</a>
-                <a class="btn" href="{{ "projects/" | relURL }}">项目作品</a>
-                <a class="btn btn-ghost" href="https://github.com/Byte-emo" target="_blank" rel="noopener">
-                    访问 GitHub
-                    {{ partial "helper/icon" "external-link" }}
-                </a>
-            </div>
+  <section class="hero-block" aria-label="个人简介">
+    <div class="hero-bottom">
+      <div class="hero-top-row">
+        <div class="hero-photo" aria-label="司中原头像">
+          <img src="/img/avatar-square.jpg" alt="司中原">
         </div>
-
-        <aside class="hero-card" aria-label="个人资料速览">
-            <div class="hero-card-bar">
-                <span class="hero-card-dots"><i></i><i></i><i></i></span>
-                <span class="hero-card-file">profile.json</span>
-            </div>
-<pre class="hero-code"><span class="c-p">{</span>
-  <span class="c-k">"name"</span>: <span class="c-s">"司中原"</span>,
-  <span class="c-k">"school"</span>: <span class="c-s">"北方民族大学"</span>,
-  <span class="c-k">"major"</span>: <span class="c-s">"数据科学与大数据技术"</span>,
-  <span class="c-k">"gradYear"</span>: <span class="c-n">2027</span>,
-  <span class="c-k">"stack"</span>: [
-    <span class="c-s">"Python"</span>, <span class="c-s">"SQL"</span>,
-    <span class="c-s">"LightGBM"</span>, <span class="c-s">"Vue 3"</span>
-  ],
-  <span class="c-k">"status"</span>: <span class="c-a">"open to work"</span>
-<span class="c-p">}</span></pre>
-        </aside>
-    </section>
-
-    <!-- Stats -->
-    <section class="hero-stats" aria-label="数据概览">
-        <div class="stat">
-            <strong>04</strong>
-            <span>完整落地项目</span>
-        </div>
-        <div class="stat">
-            <strong>04</strong>
-            <span>省级竞赛奖项</span>
-        </div>
-        <div class="stat">
-            <strong>40万<span class="stat-unit">+</span></strong>
-            <span>建模交易数据</span>
-        </div>
-        <div class="stat">
-            <strong>1w<span class="stat-unit">+</span></strong>
-            <span>校园社群成员</span>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="home-section">
-        <div class="section-head">
-            <span class="section-index">01</span>
-            <h2>精选项目</h2>
-            <a class="section-more" href="{{ "projects/" | relURL }}">全部项目 {{ partial "helper/icon" "arrow-right" }}</a>
-        </div>
-
-        <div class="project-grid">
-            {{ range $projects }}
-            <a class="project-card" href="{{ .link | relURL }}">
-                <div class="project-top">
-                    <span class="project-no">{{ .index }}</span>
-                    <span class="project-period">{{ .period }}</span>
-                </div>
-                <h3 class="project-name">{{ .title }}</h3>
-                <p class="project-role">{{ .role }}</p>
-                <p class="project-summary">{{ .summary }}</p>
-                <div class="project-foot">
-                    <div class="project-metrics">
-                        {{ range .metrics }}<span>{{ . }}</span>{{ end }}
-                    </div>
-                    <span class="project-arrow">{{ partial "helper/icon" "arrow-right" }}</span>
-                </div>
+        <div class="hero-meta">
+          <h1 class="hero-title">
+            {{ $d.hero.name }}<span class="hero-title-sep">·</span><span class="hero-title-en">{{ $d.hero.name_en }}</span>
+          </h1>
+          <div class="hero-affil">{{ $d.hero.affil }}</div>
+          <div class="hero-typeline" data-typeline="{{ delimit $d.hero.typelines " | " }}">
+            <span class="hero-typeline-sr">{{ delimit $d.hero.typelines " " }}</span>
+            <span class="hero-typeline-sizer" aria-hidden="true">{{ index $d.hero.typelines 0 }}&nbsp;</span>
+            <span class="hero-typeline-live" aria-hidden="true"><span class="hero-typeline-text">{{ index $d.hero.typelines 0 }}</span><span class="hero-typeline-caret"></span></span>
+          </div>
+          <div class="social-links">
+            <a class="social-icon" href="/resume/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>
+              <span class="social-label">在线简历</span>
             </a>
+            <a class="social-icon" href="/files/resume.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span class="social-label">简历 PDF</span>
+            </a>
+            <a class="social-icon" href="mailto:1037979687@qq.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+              <span class="social-label">Email</span>
+            </a>
+            <a class="social-icon" href="https://github.com/Byte-emo" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              <span class="social-label">GitHub</span>
+            </a>
+            <a class="social-icon" href="/projects/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <span class="social-label">项目</span>
+            </a>
+            <a class="social-icon" href="/posts/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              <span class="social-label">文章</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bio">
+        {{ range $d.hero.bio }}
+        <p>{{ . | markdownify }}</p>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <section aria-label="关于我">
+    <h2 class="section-title">关于我</h2>
+    <div class="research-prose">
+      {{ range $d.about }}
+      <p>{{ . | markdownify }}</p>
+      {{ end }}
+    </div>
+  </section>
+
+  <hr class="interests-hr">
+
+  <section aria-label="方向与技能" class="interests-section">
+    <h2 class="section-title">方向与技能</h2>
+    <div class="interests-list as-list">
+      {{ range $d.skills }}
+      <div class="interest-topic">{{ .topic }}</div>
+      <div class="interest-desc">{{ .desc }}</div>
+      {{ end }}
+    </div>
+  </section>
+
+  <hr>
+
+  <section aria-label="代表项目" id="projects">
+    <h2 class="section-title">代表项目</h2>
+    <div class="pub-list">
+      {{ range hugo.Data.projects }}
+      {{ partial "project-item.html" . }}
+      {{ end }}
+    </div>
+    <div class="section-more">
+      <a href="/projects/">查看全部项目详情 ↗</a>
+    </div>
+  </section>
+
+  <hr class="exp-hr">
+
+  <section aria-label="经历与荣誉" class="exp-section">
+    <h2 class="section-title">经历与荣誉</h2>
+    <div class="exp-list">
+      {{ range $d.experience }}
+      <div class="exp-item">
+        <span class="exp-kind{{ if eq .kind "荣誉" }} exp-kind--accent{{ end }}">{{ .kind }}</span>
+        <div class="exp-body">
+          <div class="exp-head">
+            <span class="exp-title">{{ .title }}</span>
+            <span class="exp-period">{{ .period }}</span>
+          </div>
+          <div class="exp-org">
+            {{ if eq .kind "教育" }}
+            <svg class="exp-org-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
+            {{ else if eq .kind "校园" }}
+            <svg class="exp-org-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            {{ else }}
+            <svg class="exp-org-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
             {{ end }}
+            <span>{{ .org }}</span>
+          </div>
+          {{ with .note }}<div class="exp-note">{{ . }}</div>{{ end }}
         </div>
-    </section>
+      </div>
+      {{ end }}
+    </div>
+  </section>
 
-    <!-- Latest posts -->
-    {{ if $posts }}
-    <section class="home-section">
-        <div class="section-head">
-            <span class="section-index">02</span>
-            <h2>最近文章</h2>
-            <a class="section-more" href="{{ "posts/" | relURL }}">全部文章 {{ partial "helper/icon" "arrow-right" }}</a>
+  {{ $posts := (where site.RegularPages "Section" "post").ByDate.Reverse | first 4 }}
+  {{ with $posts }}
+  <section id="notes" class="notes-band" aria-labelledby="notes-title">
+    <div class="notes-band-inner">
+      <div class="beyond-research-heading">
+        <h2 id="notes-title">项目复盘</h2>
+        <a class="beyond-research-gallery" href="/posts/">全部文章 ↗</a>
+      </div>
+      <div class="notes-viewport" data-notes-carousel>
+        <div class="notes-track">
+          {{ range $i, $page := . }}
+          <a class="note-card" href="{{ $page.RelPermalink }}">
+            <div class="note-card-top">
+              <span class="note-card-index">0{{ add $i 1 }}</span>
+              <span class="note-card-date">{{ $page.Date.Format "2006.01.02" }}</span>
+            </div>
+            <div class="note-card-tag">{{ with index $page.Params.tags 0 }}{{ . }}{{ else }}项目复盘{{ end }}</div>
+            <h3 class="note-card-title">{{ $page.Title }}</h3>
+            <p class="note-card-desc">{{ $page.Description }}</p>
+            <span class="note-card-more">阅读复盘 →</span>
+          </a>
+          {{ end }}
         </div>
-
-        <section class="article-list">
-            {{ range first 3 $posts }}
-                {{ partial "article-list/default" . }}
-            {{ end }}
-        </section>
-    </section>
-    {{ end }}
-
-    <!-- Contact -->
-    <section class="home-contact">
-        <div class="home-contact-text">
-            <span class="section-index">03 / CONTACT</span>
-            <h2>有合适的校招机会，欢迎聊聊。</h2>
-            <p>数据分析、数据开发、全栈开发方向均可，也欢迎技术交流。</p>
+      </div>
+      <div class="beyond-research-controls">
+        <button type="button" class="carousel-toggle" data-carousel-toggle aria-pressed="false">暂停轮播</button>
+        <div class="beyond-research-navigation">
+          <button type="button" data-carousel-prev aria-label="上一张">←</button>
+          <span class="beyond-research-position" data-carousel-position>01 / {{ len . }}</span>
+          <button type="button" data-carousel-next aria-label="下一张">→</button>
         </div>
-        <div class="home-contact-actions">
-            <a class="btn btn-primary" href="mailto:1037979687@qq.com">发一封邮件</a>
-            <a class="btn" href="https://github.com/Byte-emo" target="_blank" rel="noopener">GitHub</a>
-        </div>
-    </section>
+      </div>
+    </div>
+  </section>
+  {{ end }}
 
-    {{ partial "footer/footer" . }}
+  <footer class="site-footer">
+    © 2026 司中原 · 用 Hugo 构建，托管于 GitHub Pages
+  </footer>
+
 </div>
 {{ end }}

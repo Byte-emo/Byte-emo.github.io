@@ -1,0 +1,32 @@
+{{ define "body-class" }}subpage article-page{{ end }}
+{{ define "main" }}
+<article class="container article-container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/">← 返回首页</a>
+    <span class="divider" aria-hidden="true">/</span>
+    <a href="/posts/">文章</a>
+    <span class="divider" aria-hidden="true">/</span>
+    <span class="current">{{ .Title }}</span>
+  </nav>
+
+  <header class="article-header">
+    <div class="article-meta">
+      {{ with index .Params.tags 0 }}<span class="article-tag">{{ . }}</span>{{ end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 年 01 月 02 日" }}</time>
+      <span class="meta-dot" aria-hidden="true">·</span>
+      <span>约 {{ .ReadingTime }} 分钟阅读</span>
+    </div>
+    <h1 class="article-title">{{ .Title }}</h1>
+    {{ with .Description }}<p class="article-subtitle">{{ . }}</p>{{ end }}
+  </header>
+
+  <div class="article-content">
+    {{ .Content }}
+  </div>
+
+  <footer class="article-footer">
+    <a class="back-link" href="/posts/">← 返回全部文章</a>
+    <span class="article-footer-note">© 2026 司中原</span>
+  </footer>
+</article>
+{{ end }}

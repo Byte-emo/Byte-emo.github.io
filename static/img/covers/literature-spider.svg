@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="文献批量获取工具示意">
+  <rect width="1600" height="1100" fill="#EFECE3"/>
+  <g stroke="#D9D2C4" stroke-width="1">
+    <path d="M0 124H1600M0 976H1600M108 0V1100M1492 0V1100"/>
+  </g>
+  <text x="108" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 03</text>
+  <text x="1492" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">AUTOMATION · OPEN SOURCE</text>
+
+  <!-- left stack of papers -->
+  <g transform="rotate(-4 350 540)">
+    <rect x="108" y="224" width="510" height="650" rx="14" fill="#E2DBCB"/>
+    <rect x="94" y="204" width="510" height="650" rx="14" fill="#F7F4EC" stroke="#D7D0C1" stroke-width="2"/>
+    <rect x="80" y="184" width="510" height="650" rx="14" fill="#FFFFFF" stroke="#D7D0C1" stroke-width="2"/>
+    <text x="118" y="242" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#2563EB">LITERATURE ARCHIVE</text>
+    <text x="118" y="316" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="58" font-weight="700" fill="#1C1A15">文献批量获取</text>
+    <text x="118" y="362" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="21" fill="#6E685D">知网 + 维普 · 双仓库开源</text>
+    <line x1="118" y1="398" x2="552" y2="398" stroke="#E8E2D6" stroke-width="2"/>
+
+    <g font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+      <rect x="118" y="430" width="434" height="66" rx="8" fill="#FAF8F3"/>
+      <rect x="136" y="446" width="46" height="34" rx="6" fill="#2563EB"/>
+      <text x="159" y="470" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">PDF</text>
+      <text x="200" y="458" font-size="18" font-weight="700" fill="#1C1A15">多关键词分类检索结果</text>
+      <text x="200" y="482" font-size="15" fill="#8B8478">元数据自动归档 · CSV</text>
+
+      <rect x="118" y="512" width="434" height="66" rx="8" fill="#FAF8F3"/>
+      <rect x="136" y="528" width="46" height="34" rx="6" fill="#1C1A15"/>
+      <text x="159" y="552" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">CAJ</text>
+      <text x="200" y="540" font-size="18" font-weight="700" fill="#1C1A15">全文自动下载与重命名</text>
+      <text x="200" y="564" font-size="15" fill="#8B8478">无权限文献自动识别跳过</text>
+
+      <rect x="118" y="594" width="434" height="66" rx="8" fill="#FAF8F3"/>
+      <rect x="136" y="610" width="46" height="34" rx="6" fill="#E3ECFF"/>
+      <path d="M148 627l8 8 16-16" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="200" y="622" font-size="18" font-weight="700" fill="#1C1A15">滑块验证码自动识别</text>
+      <text x="200" y="646" font-size="15" fill="#8B8478">断点续爬 · 增量更新</text>
+    </g>
+
+    <text x="118" y="760" font-family="'Fraunces','Georgia',serif" font-size="98" font-weight="600" fill="#2563EB">1000+</text>
+    <text x="482" y="758" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#55504A">篇文献</text>
+    <text x="118" y="802" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#8B8478">稳定获取 · 长任务无人值守运行</text>
+  </g>
+
+  <!-- right terminal window -->
+  <rect x="760" y="200" width="732" height="620" rx="16" fill="#1C1A15"/>
+  <rect x="760" y="200" width="732" height="58" rx="16" fill="#2A2721"/>
+  <rect x="760" y="242" width="732" height="16" fill="#2A2721"/>
+  <circle cx="798" cy="229" r="8" fill="#5C574E"/><circle cx="826" cy="229" r="8" fill="#5C574E"/><circle cx="854" cy="229" r="8" fill="#5C574E"/>
+  <text x="888" y="237" font-family="'SFMono-Regular','Menlo','Consolas',monospace" font-size="18" fill="#9B9488">cnki + cqvip spider — running</text>
+
+  <g font-family="'SFMono-Regular','Menlo','Consolas',monospace" font-size="22">
+    <text x="804" y="316" fill="#7B7468">$ python run_spider.py --all</text>
+    <text x="804" y="376" fill="#FFFFFF"><tspan fill="#4ade80">✓</tspan> 关键词检索：多分类任务已建立</text>
+    <text x="804" y="430" fill="#FFFFFF"><tspan fill="#4ade80">✓</tspan> PDF / CAJ 下载队列：1,024 篇</text>
+    <text x="804" y="484" fill="#FFFFFF"><tspan fill="#4ade80">✓</tspan> 无权限文献：跳过 37 篇</text>
+    <text x="804" y="538" fill="#FFFFFF"><tspan fill="#4ade80">✓</tspan> 滑块验证码：自动识别通过</text>
+    <text x="804" y="592" fill="#FFFFFF"><tspan fill="#4ade80">✓</tspan> 元数据归档：literature.csv</text>
+    <text x="804" y="646" fill="#2563EB">↻ checkpoint saved · 可断点续爬</text>
+  </g>
+  <rect x="804" y="694" width="642" height="14" rx="7" fill="#34302A"/>
+  <rect x="804" y="694" width="512" height="14" rx="7" fill="#4ade80"/>
+  <text x="804" y="750" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#B9B2A5">100 篇文献：5–6 小时 → 约 30 分钟</text>
+  <text x="1440" y="750" text-anchor="end" font-family="'Fraunces','Georgia',serif" font-size="38" font-weight="600" fill="#4ade80">10×</text>
+
+  <!-- flow arrow -->
+  <path d="M628 540 C686 540 700 520 748 520" fill="none" stroke="#2563EB" stroke-width="5" stroke-linecap="round"/>
+  <path d="M734 504 L756 522 L734 540" fill="none" stroke="#2563EB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="760" y="900" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="34" font-weight="700" fill="#1C1A15">知网 + 维普文献批量获取工具集</text>
+  <text x="1492" y="900" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#7D766A">独立开发 · 开源双仓库</text>
+  <text x="108" y="1020" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="600" letter-spacing="2" fill="#8B8478">GITHUB.COM/BYTE-EMO/CNKI_SPIDER　·　CQVIP_SPIDER</text>
+</svg>
