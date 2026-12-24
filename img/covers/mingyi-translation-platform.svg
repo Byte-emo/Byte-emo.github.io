@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="明译快道翻译服务平台示意">
+  <rect width="1600" height="1100" fill="#EFEBE1"/>
+  <g stroke="#D9D2C4" stroke-width="1">
+    <path d="M0 124H1600M0 976H1600M108 0V1100M1492 0V1100"/>
+  </g>
+  <text x="108" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 04</text>
+  <text x="1492" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">FULL-STACK · MINI PROGRAM</text>
+
+  <!-- phone frame -->
+  <rect x="132" y="172" width="408" height="770" rx="48" fill="#1C1A15"/>
+  <rect x="150" y="190" width="372" height="734" rx="34" fill="#FAF8F3"/>
+  <rect x="288" y="210" width="96" height="20" rx="10" fill="#1C1A15"/>
+  <text x="336" y="286" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="26" font-weight="700" fill="#1C1A15">明译快道</text>
+  <text x="336" y="314" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#8B8478">文本 · 文件 · 语音翻译</text>
+
+  <!-- language switch -->
+  <rect x="182" y="344" width="308" height="58" rx="29" fill="#FFFFFF" stroke="#E3DDCF"/>
+  <text x="246" y="381" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#1C1A15">中文</text>
+  <path d="M314 374h30m-10-10 10 10-10 10" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="386" y="381" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#2563EB">EN</text>
+
+  <!-- chat bubbles -->
+  <rect x="182" y="438" width="248" height="88" rx="18" fill="#FFFFFF" stroke="#E3DDCF"/>
+  <text x="204" y="474" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#1C1A15">请帮我翻译这份合同</text>
+  <text x="204" y="504" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#8B8478">文件翻译 · PDF / DOCX</text>
+
+  <rect x="244" y="552" width="246" height="104" rx="18" fill="#2563EB"/>
+  <text x="266" y="588" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="17" font-weight="600" fill="#E8F0FF">Translated · 12,480 chars</text>
+  <text x="266" y="618" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">译稿已生成，可下载查看</text>
+  <text x="266" y="642" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#D5E2FF">状态：已完成</text>
+
+  <!-- voice waveform -->
+  <rect x="182" y="686" width="308" height="86" rx="18" fill="#FFFFFF" stroke="#E3DDCF"/>
+  <g stroke="#2563EB" stroke-width="4" stroke-linecap="round">
+    <line x1="214" y1="716" x2="214" y2="742"/>
+    <line x1="232" y1="706" x2="232" y2="752"/>
+    <line x1="250" y1="720" x2="250" y2="738"/>
+    <line x1="268" y1="698" x2="268" y2="760"/>
+    <line x1="286" y1="712" x2="286" y2="746"/>
+    <line x1="304" y1="704" x2="304" y2="754"/>
+    <line x1="322" y1="722" x2="322" y2="736"/>
+  </g>
+  <text x="356" y="735" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="700" fill="#1C1A15">语音翻译</text>
+  <text x="356" y="759" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8B8478">00:24</text>
+
+  <rect x="182" y="812" width="308" height="64" rx="32" fill="#1C1A15"/>
+  <text x="336" y="852" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">微信小程序 · uni-app</text>
+
+  <!-- dashboard window -->
+  <rect x="632" y="176" width="860" height="706" rx="18" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="2"/>
+  <rect x="632" y="176" width="860" height="64" rx="18" fill="#F8F6F1"/>
+  <rect x="632" y="222" width="860" height="18" fill="#F8F6F1"/>
+  <line x1="632" y1="240" x2="1492" y2="240" stroke="#E6E0D3" stroke-width="2"/>
+  <circle cx="668" cy="208" r="7" fill="#DDD6C8"/><circle cx="694" cy="208" r="7" fill="#DDD6C8"/><circle cx="720" cy="208" r="7" fill="#DDD6C8"/>
+  <text x="756" y="215" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="17" fill="#8B8478">明译快道 · 运营管理后台</text>
+
+  <!-- service cards -->
+  <rect x="668" y="280" width="238" height="152" rx="12" fill="#F8F6F1" stroke="#E6E0D3"/>
+  <rect x="692" y="304" width="42" height="42" rx="10" fill="#E8F0FF"/>
+  <text x="713" y="333" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#2563EB">文</text>
+  <text x="692" y="384" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#1C1A15">文本翻译</text>
+  <text x="692" y="410" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#8B8478">按字符计费</text>
+
+  <rect x="930" y="280" width="238" height="152" rx="12" fill="#F8F6F1" stroke="#E6E0D3"/>
+  <rect x="954" y="304" width="42" height="42" rx="10" fill="#E8F0FF"/>
+  <text x="975" y="333" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#2563EB">档</text>
+  <text x="954" y="384" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#1C1A15">文件翻译</text>
+  <text x="954" y="410" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#8B8478">按文件大小计费</text>
+
+  <rect x="1192" y="280" width="238" height="152" rx="12" fill="#1C1A15"/>
+  <rect x="1216" y="304" width="42" height="42" rx="10" fill="#2563EB"/>
+  <text x="1237" y="333" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">音</text>
+  <text x="1216" y="384" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">语音翻译</text>
+  <text x="1216" y="410" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#B9B2A5">按时长计费</text>
+
+  <!-- stats -->
+  <rect x="668" y="468" width="374" height="330" rx="12" fill="#FFFFFF" stroke="#E6E0D3"/>
+  <text x="696" y="518" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="26" font-weight="700" fill="#1C1A15">后端接口规模</text>
+  <text x="696" y="654" font-family="'Fraunces','Georgia',serif" font-size="148" font-weight="600" fill="#2563EB">117</text>
+  <text x="696" y="706" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" fill="#55504A">个 RESTful API</text>
+  <line x1="696" y1="734" x2="1014" y2="734" stroke="#E8E2D6" stroke-width="2"/>
+  <text x="696" y="772" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#7D766A">JWT + Spring Security · MySQL</text>
+
+  <rect x="1066" y="468" width="364" height="330" rx="12" fill="#F8F6F1" stroke="#E6E0D3"/>
+  <text x="1094" y="518" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="26" font-weight="700" fill="#1C1A15">业务模块</text>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#55504A">
+    <text x="1094" y="568">· 用户 / 订单 / 定价 / 退款</text>
+    <text x="1094" y="620">· 术语库 / 调度 / 文件 / 日志</text>
+    <text x="1094" y="672">· 短信 / 微信双登录</text>
+    <text x="1094" y="724">· 路径遍历 / SQL 注入防护</text>
+  </g>
+  <text x="1094" y="774" font-family="'Fraunces','Georgia',serif" font-size="44" font-weight="600" fill="#1C1A15">16 <tspan font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#7D766A">个模块</tspan></text>
+
+  <text x="632" y="950" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="34" font-weight="700" fill="#1C1A15">「明译快道」翻译服务平台</text>
+  <text x="1492" y="950" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#7D766A">Spring Boot · uni-app · Vue 3 · MySQL</text>
+  <text x="108" y="1020" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="600" letter-spacing="2" fill="#8B8478">TEXT · FILE · VOICE TRANSLATION PLATFORM</text>
+</svg>
