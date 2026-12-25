@@ -1,5 +1,26 @@
-# 首页精选项目
+# 首页精选项目（featured: true 会显示在首页；全部项目在 /projects/ 展示）
 - index: "01"
+  featured: true
+  title: "朝夕日记"
+  category: "HarmonyOS · 已上架"
+  role: "独立开发 · ArkTS / ArkUI / 云空间备份"
+  period: "2026.10 — 至今"
+  venue: "1.0.14 已上架 AppGallery · 1.0.15 已提审"
+  summary: "一款本机优先的鸿蒙日记应用：文字、图片、手写与语音都能记，支持端侧离线 AI 记、3D 朝夕树与人物星图、华为云空间备份和一页成书；1.0.14 已正式上架。"
+  tags:
+    - label: "体验"
+      value: "17 枚 3D 勋章 · 5 张桌面卡片"
+    - label: "状态"
+      value: "1.0.14 已上架 · 1.0.15 提审"
+  cover: "/img/covers/zhaoxi-diary.svg"
+  link: "/posts/zhaoxi-diary/"
+  actions:
+    - label: "项目复盘"
+      url: "/posts/zhaoxi-diary/"
+      type: "note"
+
+- index: "02"
+  featured: true
   title: "智慧养老服务平台"
   category: "全栈开发 · 已上线"
   role: "项目负责人 · Python / Django / Vue 3 / MySQL"
@@ -21,7 +42,68 @@
       url: "/posts/smart-elderly-care/"
       type: "note"
 
-- index: "02"
+- index: "03"
+  featured: true
+  title: "一日一色 HueDay"
+  category: "HarmonyOS · 传统文化"
+  role: "独立开发 · ArkTS / ArkUI / Core Vision Kit"
+  period: "2026.12"
+  venue: "2.3.0 已提交审核 · 零网络权限"
+  summary: "把中国传统色装进口袋的鸿蒙色彩应用：166 种传统色、二十四节气与七十二候、取色识色、色戏、色听与壁纸工坊，纯本地运行。"
+  tags:
+    - label: "色谱"
+      value: "166 种传统色 · 72 候"
+    - label: "状态"
+      value: "2.3.0 提审中 · 无第三方 SDK"
+  cover: "/img/covers/hueday.svg"
+  link: "/posts/hueday/"
+  actions:
+    - label: "项目复盘"
+      url: "/posts/hueday/"
+      type: "note"
+
+- index: "04"
+  featured: true
+  title: "记账搭子 · 订阅账本"
+  category: "HarmonyOS + Flutter · 跨端"
+  role: "独立开发 · ArkTS / Flutter / 本机 AI"
+  period: "2026.11 — 至今"
+  venue: "HarmonyOS 1.2.1 · Flutter Android / iOS"
+  summary: "把订阅管理与日常记账放进一本账：本机 AI 一句话记账、多账本、资产账户与对账、续费日历、预算和年度报告；同一套体验延伸到鸿蒙与 Flutter 双端。"
+  tags:
+    - label: "形态"
+      value: "鸿蒙原生 + Flutter 跨端"
+    - label: "能力"
+      value: "本机 AI 记账 · 多账本"
+  cover: "/img/covers/subledger.svg"
+  link: "/posts/subledger/"
+  actions:
+    - label: "项目复盘"
+      url: "/posts/subledger/"
+      type: "note"
+
+- index: "05"
+  featured: true
+  title: "Handwrite · 手写纸页"
+  category: "HarmonyOS · 文档工具"
+  role: "独立开发 · ArkTS / ArkGraphics2D / PDF Kit"
+  period: "2026.12"
+  venue: "1.2.1 审核中 · 手机 / 平板 / 2in1"
+  summary: "基于开源 handwrite-app 的鸿蒙原生复刻与扩展：把 Word、PDF、电子书、网页和图片变成手写纸页，支持 41 款字体、24 种版式与多格式导出。"
+  tags:
+    - label: "字迹"
+      value: "41 款字体 · 24 种纸张版式"
+    - label: "导出"
+      value: "PDF · JPG · PNG · ZIP"
+  cover: "/img/covers/handwrite.svg"
+  link: "/posts/handwrite/"
+  actions:
+    - label: "项目复盘"
+      url: "/posts/handwrite/"
+      type: "note"
+
+- index: "06"
+  featured: true
   title: "二手车价格预测建模及实现"
   category: "机器学习 · 数据分析"
   role: "项目负责人 · Python / LightGBM / CatBoost / Flask"
@@ -40,7 +122,88 @@
       url: "/posts/used-car-price-prediction/"
       type: "note"
 
-- index: "03"
+- index: "07"
+  featured: false
+  title: "一笔勾销"
+  category: "HarmonyOS · 原创游戏"
+  role: "独立开发 · Canvas 2D / Web Audio / ArkWeb"
+  period: "2026.12"
+  venue: "真机 31 项全通过 · 60 fps"
+  summary: "一个用宣纸、墨妖和朱砂印做成的新中式水墨动作肉鸽：单指画圈封妖，18 门笔法、4 张画卷、6 种墨妖；画面与五声音阶音效全部原创，纯离线运行。"
+  tags:
+    - label: "玩法"
+      value: "18 门笔法 · 4 张画卷 · 6 种墨妖"
+    - label: "验证"
+      value: "31 项真机测试 · 62 项无头测试"
+  cover: "/img/covers/yibigouxiao.svg"
+  link: "/posts/yibigouxiao/"
+  actions:
+    - label: "项目复盘"
+      url: "/posts/yibigouxiao/"
+      type: "note"
+
+- index: "08"
+  featured: false
+  title: "吹吸之间 Blow & Draw"
+  category: "HarmonyOS · 音频应用"
+  role: "独立开发 · ArkTS / AudioRenderer / 实时合成"
+  period: "2026.12"
+  venue: "1.2.0 · 横屏 · 无网络权限"
+  summary: "把十孔口琴装进手机：上排吹气、下排吸气，多指和弦与 12 种调式；AudioRenderer 实时合成、3 首曲谱跟练、5 项压音练习、录音回放与 WAV 导出。"
+  tags:
+    - label: "声音"
+      value: "12 调式 · 12 并发 voice"
+    - label: "练习"
+      value: "3 首曲谱 · 5 项压音练习"
+  cover: "/img/covers/pocketharp.svg"
+  link: "/posts/pocketharp/"
+  actions:
+    - label: "项目复盘"
+      url: "/posts/pocketharp/"
+      type: "note"
+
+- index: "09"
+  featured: false
+  title: "博杯"
+  category: "HarmonyOS · 民俗互动"
+  role: "独立开发 · ArkTS / 物理模拟 / 传感器"
+  period: "2026.12"
+  venue: "1.0.1 已提交审核 · 60 fps"
+  summary: "用红木月牙筊杯还原闽南与台湾的掷筊民俗：晃动手机或手动点按，两杯独立翻滚落定，给出圣筊、笑筊、阴筊、立筊四种结果；加速度数据只在本地实时计算。"
+  tags:
+    - label: "四种卦象"
+      value: "圣筊 / 笑筊 / 阴筊 / 立筊"
+    - label: "状态"
+      value: "1.0.1 已提审 · 零网络权限"
+  cover: "/img/covers/bobei.svg"
+  link: "/posts/bobei/"
+  actions:
+    - label: "项目复盘"
+      url: "/posts/bobei/"
+      type: "note"
+
+- index: "10"
+  featured: false
+  title: "「明译快道」翻译服务平台"
+  category: "全栈开发 · 小程序"
+  role: "项目负责人 · Spring Boot / MyBatis-Plus / MySQL / uni-app / Vue 3"
+  period: "2026.05 — 2026.06"
+  venue: "117 个 RESTful API · 16 个业务模块"
+  summary: "覆盖文本、文件、语音 3 类翻译服务，包含微信小程序与运营管理后台，以及订单、定价、退款、调度等完整业务链路。"
+  tags:
+    - label: "数据层"
+      value: "15+ 张数据表 · 3 种计费引擎"
+    - label: "端"
+      value: "微信小程序 · Vue 3 管理后台"
+  cover: "/img/covers/mingyi-translation-platform.svg"
+  link: "/posts/mingyi-translation-platform/"
+  actions:
+    - label: "项目复盘"
+      url: "/posts/mingyi-translation-platform/"
+      type: "note"
+
+- index: "11"
+  featured: false
   title: "知网 + 维普文献批量获取工具集"
   category: "自动化工具 · 开源"
   role: "独立开发 · Python / DrissionPage / Requests / CSV"
@@ -65,21 +228,22 @@
       url: "https://github.com/Byte-emo/Cqvip_spider"
       type: "github"
 
-- index: "04"
-  title: "「明译快道」翻译服务平台"
-  category: "全栈开发 · 小程序"
-  role: "项目负责人 · Spring Boot / MyBatis-Plus / MySQL / uni-app / Vue 3"
-  period: "2026.05 — 2026.06"
-  venue: "117 个 RESTful API · 16 个业务模块"
-  summary: "覆盖文本、文件、语音 3 类翻译服务，包含微信小程序与运营管理后台，以及订单、定价、退款、调度等完整业务链路。"
+- index: "12"
+  featured: false
+  title: "领地跑者 Territory Run"
+  category: "HarmonyOS · 运动算法"
+  role: "独立开发 · ArkTS / Map Kit / 几何算法"
+  period: "2026.12"
+  venue: "工程编译通过 · 8 个页面完成"
+  summary: "把每一次跑步变成一块领地：GPS 轨迹经过清洗、抽稀、闭环检测、栅格化、差集与面积计算，得到本次覆盖区域，并接入排行榜、俱乐部与段位系统；真机验证进行中。"
   tags:
-    - label: "数据层"
-      value: "15+ 张数据表 · 3 种计费引擎"
-    - label: "端"
-      value: "微信小程序 · Vue 3 管理后台"
-  cover: "/img/covers/mingyi-translation-platform.svg"
-  link: "/posts/mingyi-translation-platform/"
+    - label: "算法"
+      value: "闭环检测 · 栅格化 · 面积结算"
+    - label: "状态"
+      value: "v1.0.0 编译通过"
+  cover: "/img/covers/territory-run.svg"
+  link: "/posts/territory-run/"
   actions:
     - label: "项目复盘"
-      url: "/posts/mingyi-translation-platform/"
+      url: "/posts/territory-run/"
       type: "note"

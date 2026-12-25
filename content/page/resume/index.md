@@ -2,7 +2,7 @@
 title: "简历"
 url: "/resume/"
 eyebrow: "RESUME"
-description: "求职意向：数据分析师 / 数据开发工程师 · 2027 届本科应届生"
+description: "求职意向：数据分析 / 数据开发 / 全栈开发 / 鸿蒙客户端开发 · 2027 届本科应届生"
 ---
 <div class="resume-toolbar">
 <div class="resume-contact">
@@ -85,7 +85,62 @@ description: "求职意向：数据分析师 / 数据开发工程师 · 2027 届
 </section>
 
 <section class="resume-section">
-<h2 class="resume-section-title"><span>03</span>荣誉奖项</h2>
+<h2 class="resume-section-title"><span>03</span>鸿蒙应用作品</h2>
+
+<div class="resume-entry">
+<div class="resume-entry-head">
+<h3>朝夕日记</h3>
+<span class="resume-period">2026.10 — 至今</span>
+</div>
+<p class="resume-entry-role">独立开发　｜　1.0.14 已上架华为应用市场，1.0.15 审核中</p>
+<ul class="resume-bullets">
+<li>基于 ArkTS / ArkUI 独立开发本机优先的鸿蒙日记应用，支持文字、图片、手写、语音与端侧离线 AI 记，采用 RDB 与沙箱文件存储，并通过华为云空间自动备份加密快照。</li>
+<li>实现 3D 朝夕树与人物星图、17 枚可 360° 查看的 3D 勋章、一页成书（导出 A4 PDF）、5 张桌面服务卡片，以及私密日记、应用锁、回收站与后台模糊遮挡。</li>
+<li>完成 147 个 ArkTS 源文件、约 5.7 万行代码的工程交付，覆盖手机、平板与 PC 宽屏适配。</li>
+</ul>
+</div>
+
+<div class="resume-entry">
+<div class="resume-entry-head">
+<h3>一日一色 HueDay</h3>
+<span class="resume-period">2026.12</span>
+</div>
+<p class="resume-entry-role">独立开发　｜　2.3.0 已提交审核</p>
+<ul class="resume-bullets">
+<li>围绕中国传统色设计「识色 / 玩色 / 藏色」三条主线，内置 166 种传统色、二十四节气与七十二候，提供今日配色、年度色历与壁纸工坊。</li>
+<li>实现色镜取色与主体分割、多种色戏玩法、实时音频合成「色听」、色息呼吸与碰一碰传色卡；应用无网络权限、无账号、无广告、无第三方 SDK。</li>
+</ul>
+</div>
+
+<div class="resume-entry">
+<div class="resume-entry-head">
+<h3>记账搭子 · 订阅账本</h3>
+<span class="resume-period">2026.11 — 至今</span>
+</div>
+<p class="resume-entry-role">独立开发　｜　HarmonyOS 1.2.1 + Flutter Android / iOS</p>
+<ul class="resume-bullets">
+<li>把订阅管理与日常记账放进一本账：支持本机 AI 一句话记账、多账本（日常 / 旅行 / 装修）、资产账户与对账、续费日历、预算、年度账单、情绪账单与订阅体检。</li>
+<li>支持 CSV / TXT / XLSX 与截图导入、华为 Account Kit 登录、应用锁与桌面服务卡片；基于 Flutter 将同一套产品体验延伸到 Android / iOS。</li>
+</ul>
+</div>
+
+<div class="resume-entry">
+<div class="resume-entry-head">
+<h3>Handwrite · 手写纸页</h3>
+<span class="resume-period">2026.12</span>
+</div>
+<p class="resume-entry-role">独立开发　｜　1.2.1 审核中</p>
+<ul class="resume-bullets">
+<li>基于开源 handwrite-app 完成 HarmonyOS 原生复刻与扩展：使用 ArkGraphics2D 进行手写渲染，支持 41 款手写字体、24 种纸张版式、30 种材质、39 种墨色与 20 种笔型。</li>
+<li>使用 PDFKit 提取文字、CoreVisionKit 本地 OCR 识别扫描件与图片，支持 20+ 格式导入，以及 PDF / JPG / PNG / 长图 / ZIP / TXT 多种格式导出。</li>
+</ul>
+</div>
+
+<p class="resume-text"><strong>其他鸿蒙作品：</strong>一笔勾销（原创水墨动作肉鸽，18 门笔法 / 4 张画卷 / 60 fps，真机 31 项测试通过）、吹吸之间（十孔口琴实时音频合成，12 调式 / 12 并发 voice / WAV 导出）、博杯（双杯物理模拟与加速度传感掷筊，60 fps，1.0.1 已提审）、领地跑者（GPS 轨迹闭环检测与栅格化面积结算，工程编译通过）。</p>
+</section>
+
+<section class="resume-section">
+<h2 class="resume-section-title"><span>04</span>荣誉奖项</h2>
 <ul class="award-list">
 <li>
 <span class="award-name">中国国际大学生创新创业大赛</span>
@@ -116,7 +171,7 @@ description: "求职意向：数据分析师 / 数据开发工程师 · 2027 届
 </section>
 
 <section class="resume-section">
-<h2 class="resume-section-title"><span>04</span>校园 / 组织经历</h2>
+<h2 class="resume-section-title"><span>05</span>校园 / 组织经历</h2>
 
 <div class="resume-entry">
 <div class="resume-entry-head">
@@ -144,11 +199,11 @@ description: "求职意向：数据分析师 / 数据开发工程师 · 2027 届
 </section>
 
 <section class="resume-section">
-<h2 class="resume-section-title"><span>05</span>专业技能</h2>
+<h2 class="resume-section-title"><span>06</span>专业技能</h2>
 <div class="skill-grid">
 <div class="skill-row">
 <span class="skill-label">编程语言</span>
-<p>Python（熟练）、SQL（熟练）</p>
+<p>Python（熟练）、SQL（熟练）、ArkTS、Java、JavaScript</p>
 </div>
 <div class="skill-row">
 <span class="skill-label">机器学习</span>
@@ -163,6 +218,10 @@ description: "求职意向：数据分析师 / 数据开发工程师 · 2027 届
 <p>MySQL、Django、Flask、RESTful API、Vue 3</p>
 </div>
 <div class="skill-row">
+<span class="skill-label">鸿蒙与跨端</span>
+<p>ArkTS / ArkUI、HarmonyOS API 26、沉浸光感与桌面卡片、PDF Kit / CoreVisionKit / Map Kit / AudioRenderer、Flutter；真机回归与 AGC 提审流程</p>
+</div>
+<div class="skill-row">
 <span class="skill-label">爬虫与自动化</span>
 <p>DrissionPage、Requests（滑块验证码识别、断点续爬）</p>
 </div>
@@ -174,8 +233,8 @@ description: "求职意向：数据分析师 / 数据开发工程师 · 2027 届
 </section>
 
 <section class="resume-section">
-<h2 class="resume-section-title"><span>06</span>个人总结</h2>
-<p class="resume-text">数据科学与大数据技术专业 2027 届本科生，具备数据采集 → 清洗 → 建模 → 可视化的全流程能力。主导 5 人团队完成二手车价格预测项目（40 万+ 条真实数据，LightGBM + CatBoost 融合），牵头或独立完成文献获取工具、翻译服务平台、智慧养老平台等 4 个落地项目，覆盖 Python / Java 双栈、全栈开发与机器学习建模。获多项省级奖项与校级一等奖学金，并担任华为花粉俱乐部高校部长。</p>
+<h2 class="resume-section-title"><span>07</span>个人总结</h2>
+<p class="resume-text">数据科学与大数据技术专业 2027 届本科生，具备数据采集 → 清洗 → 建模 → 可视化的全流程能力，也能独立完成从后端、数据库到前端与移动端的完整交付。主导或独立完成 12 个项目，包括 8 款 HarmonyOS 原生应用（「朝夕日记」1.0.14 已上架华为应用市场）以及智慧养老服务平台、明译快道翻译平台、二手车价格预测（40 万+ 条真实数据，LightGBM + CatBoost 融合，R² 0.90）与文献获取工具。获多项省级奖项与校级一等奖学金，并担任华为花粉俱乐部高校部长。</p>
 </section>
 
 </div>

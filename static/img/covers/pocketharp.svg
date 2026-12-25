@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="吹吸之间 Blow and Draw 应用界面示意">
+  <rect width="1600" height="1100" fill="#EEE9DF"/>
+  <g stroke="#D8D1C2" stroke-width="1">
+    <path d="M0 120H1600M0 980H1600M110 0V1100M1490 0V1100"/>
+  </g>
+  <text x="110" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 08</text>
+  <text x="1490" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">HARMONYOS · AUDIO</text>
+
+  <!-- landscape phone -->
+  <rect x="120" y="190" width="880" height="450" rx="54" fill="#1C1A15"/>
+  <rect x="138" y="208" width="844" height="414" rx="38" fill="#F8F6F1"/>
+  <rect x="520" y="220" width="80" height="14" rx="7" fill="#1C1A15"/>
+  <text x="174" y="272" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="28" font-weight="700" fill="#1C1A15">吹吸之间</text>
+  <text x="320" y="272" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="15" fill="#8B8478">Blow &amp; Draw</text>
+  <rect x="742" y="244" width="122" height="36" rx="18" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="803" y="268" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#1C1A15">C 大调　▾</text>
+  <text x="944" y="268" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A">12 种调式</text>
+
+  <!-- harmonica grid -->
+  <text x="178" y="356" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="700" fill="#2563EB">吹</text>
+  <text x="178" y="414" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="700" fill="#1C1A15">吸</text>
+  <g font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    <!-- blow row -->
+    <rect x="210" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="240" y="354" fill="#2563EB">C</text>
+    <rect x="278" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="308" y="354" fill="#2563EB">E</text>
+    <rect x="346" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="376" y="354" fill="#2563EB">G</text>
+    <rect x="414" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="444" y="354" fill="#2563EB">C</text>
+    <rect x="482" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="512" y="354" fill="#2563EB">E</text>
+    <rect x="550" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="580" y="354" fill="#2563EB">G</text>
+    <rect x="618" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="648" y="354" fill="#2563EB">C</text>
+    <rect x="686" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="716" y="354" fill="#2563EB">E</text>
+    <rect x="754" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="784" y="354" fill="#2563EB">G</text>
+    <rect x="822" y="322" width="60" height="50" rx="12" fill="#E8F0FF" stroke="#2563EB" stroke-width="2"/><text x="852" y="354" fill="#2563EB">C</text>
+    <!-- draw row -->
+    <rect x="210" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="240" y="414" fill="#FFFFFF">D</text>
+    <rect x="278" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="308" y="414" fill="#FFFFFF">G</text>
+    <rect x="346" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="376" y="414" fill="#FFFFFF">B</text>
+    <rect x="414" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="444" y="414" fill="#FFFFFF">D</text>
+    <rect x="482" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="512" y="414" fill="#FFFFFF">F</text>
+    <rect x="550" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="580" y="414" fill="#FFFFFF">A</text>
+    <rect x="618" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="648" y="414" fill="#FFFFFF">B</text>
+    <rect x="686" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="716" y="414" fill="#FFFFFF">D</text>
+    <rect x="754" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="784" y="414" fill="#FFFFFF">F</text>
+    <rect x="822" y="382" width="60" height="50" rx="12" fill="#1C1A15"/><text x="852" y="414" fill="#FFFFFF">A</text>
+  </g>
+  <g font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="11" fill="#8B8478" text-anchor="middle">
+    <text x="240" y="456">1</text><text x="308" y="456">2</text><text x="376" y="456">3</text><text x="444" y="456">4</text><text x="512" y="456">5</text>
+    <text x="580" y="456">6</text><text x="648" y="456">7</text><text x="716" y="456">8</text><text x="784" y="456">9</text><text x="852" y="456">10</text>
+  </g>
+
+  <!-- waveform + actions -->
+  <g stroke="#2563EB" stroke-width="5" stroke-linecap="round">
+    <path d="M218 566v10M232 554v34M246 562v18M260 546v50M274 558v26M288 540v62M302 552v38M316 558v26M330 544v54M344 556v30M358 550v42M372 560v22M386 544v54M400 554v34M414 560v22M428 548v46M442 556v30M456 562v18M470 550v42M484 558v26M498 546v50M512 556v30M526 562v18M540 552v38"/>
+  </g>
+  <text x="580" y="584" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A">AudioRenderer 实时合成</text>
+  <rect x="800" y="542" width="140" height="40" rx="20" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="870" y="568" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#55504A">录音回放</text>
+
+  <!-- three cards under phone -->
+  <rect x="130" y="690" width="270" height="150" rx="18" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <path d="M170 772l24-24 24 24M194 748v44" fill="none" stroke="#2563EB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="250" y="754" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="23" font-weight="700" fill="#1C1A15">上排 · 吹气</text>
+  <text x="250" y="784" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="14" fill="#7D766A">Blow · 向上送气</text>
+  <text x="250" y="810" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8B8478">C E G 三音反复</text>
+
+  <rect x="420" y="690" width="270" height="150" rx="18" fill="#1C1A15"/>
+  <path d="M460 760l24 24 24-24M484 784v-44" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="540" y="754" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="23" font-weight="700" fill="#FFFFFF">下排 · 吸气</text>
+  <text x="540" y="784" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="14" fill="#B9B2A5">Draw · 向下收气</text>
+  <text x="540" y="810" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8B8478">D G B 三音反复</text>
+
+  <rect x="710" y="690" width="290" height="150" rx="18" fill="#F8F6F1" stroke="#E6E0D3" stroke-width="2"/>
+  <g fill="#2563EB"><circle cx="754" cy="748" r="9"/><circle cx="778" cy="748" r="9"/><circle cx="802" cy="748" r="9"/></g>
+  <text x="830" y="754" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="23" font-weight="700" fill="#1C1A15">多指和弦</text>
+  <text x="830" y="784" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">按住多个孔，吹出和声</text>
+  <text x="830" y="810" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8B8478">可选调式、曲谱与随机挑战</text>
+
+  <!-- right info -->
+  <text x="1050" y="242" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#7D766A">把十孔口琴，装进手机</text>
+  <text x="1050" y="326" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="64" font-weight="700" fill="#1C1A15">吹吸之间</text>
+  <text x="1050" y="368" font-family="'Fraunces','Georgia',serif" font-size="34" font-weight="600" fill="#2563EB">Blow &amp; Draw</text>
+  <text x="1050" y="408" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#6E685D">一支装在手机里的十孔口琴</text>
+  <rect x="1050" y="426" width="64" height="4" fill="#2563EB"/>
+
+  <rect x="1050" y="462" width="200" height="136" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1074" y="530" font-family="'Fraunces','Georgia',serif" font-size="52" font-weight="600" fill="#1C1A15">12</text>
+  <text x="1134" y="512" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">种调式</text>
+  <text x="1134" y="538" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">C 到 B 一键切换</text>
+
+  <rect x="1270" y="462" width="200" height="136" rx="16" fill="#1C1A15"/>
+  <text x="1294" y="530" font-family="'Fraunces','Georgia',serif" font-size="52" font-weight="600" fill="#FFFFFF">12</text>
+  <text x="1354" y="512" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">并发 voice</text>
+  <text x="1354" y="538" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#B9B2A5">28 谐波 · 双共振峰</text>
+
+  <rect x="1050" y="614" width="200" height="136" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1074" y="682" font-family="'Fraunces','Georgia',serif" font-size="52" font-weight="600" fill="#1C1A15">3</text>
+  <text x="1114" y="664" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">首曲谱</text>
+  <text x="1114" y="690" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">跟练评分 · 随机挑战</text>
+
+  <rect x="1270" y="614" width="200" height="136" rx="16" fill="#F8F6F1" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1294" y="682" font-family="'Fraunces','Georgia',serif" font-size="52" font-weight="600" fill="#1C1A15">5</text>
+  <text x="1334" y="664" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">项压音</text>
+  <text x="1334" y="690" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">压音实验室 · 5 个练习</text>
+
+  <rect x="1050" y="780" width="420" height="84" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1074" y="816" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#1C1A15">实时合成，不靠采样包</text>
+  <text x="1074" y="842" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A">1024 点单周期波表 · WAV 导出</text>
+
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#55504A" text-anchor="middle">
+    <rect x="1050" y="886" width="92" height="36" rx="18" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="1096" y="910">1.2.0</text>
+    <rect x="1152" y="886" width="98" height="36" rx="18" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="1201" y="910">纯单机</text>
+    <rect x="1260" y="886" width="140" height="36" rx="18" fill="#1C1A15"/><text x="1330" y="910" fill="#FFFFFF">无网络权限</text>
+  </g>
+
+  <text x="110" y="1025" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="32" font-weight="700" fill="#1C1A15">吹吸之间 Blow &amp; Draw</text>
+  <text x="1490" y="1025" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#7D766A">横过手机，吹一首自己的曲子</text>
+</svg>

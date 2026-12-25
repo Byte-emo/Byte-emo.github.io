@@ -4,7 +4,7 @@
   <g stroke="#D8D1C2" stroke-width="1">
     <path d="M0 120H1600M0 980H1600M110 0V1100M1490 0V1100"/>
   </g>
-  <text x="110" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 01</text>
+  <text x="110" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 02</text>
   <text x="1490" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">FULL-STACK · LIVE</text>
 
   <!-- browser window -->

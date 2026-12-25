@@ -1,5 +1,7 @@
 {{ define "body-class" }}subpage{{ end }}
 {{ define "main" }}
+{{ $featured := where hugo.Data.projects "featured" true }}
+{{ $more := where hugo.Data.projects "featured" false }}
 <div class="container">
   <nav class="breadcrumb" aria-label="面包屑导航">
     <a href="/">← 返回首页</a>
@@ -15,12 +17,12 @@
 
   <div class="projects-overview">
     <div class="overview-cell">
-      <strong>04</strong>
-      <span>完整落地项目</span>
+      <strong>12</strong>
+      <span>完整项目作品</span>
     </div>
     <div class="overview-cell">
-      <strong>02</strong>
-      <span>开源仓库</span>
+      <strong>08</strong>
+      <span>鸿蒙原生应用</span>
     </div>
     <div class="overview-cell">
       <strong>40万+</strong>
@@ -32,13 +34,31 @@
     </div>
   </div>
 
-  <section aria-label="全部项目">
+  <section aria-label="核心项目" class="projects-group">
+    <div class="projects-group-head">
+      <h2>核心项目</h2>
+      <span>{{ len $featured }} 个</span>
+    </div>
     <div class="pub-list">
-      {{ range hugo.Data.projects }}
+      {{ range $featured }}
       {{ partial "project-item.html" . }}
       {{ end }}
     </div>
   </section>
+
+  {{ with $more }}
+  <section aria-label="更多项目" class="projects-group projects-group--more">
+    <div class="projects-group-head">
+      <h2>更多项目</h2>
+      <span>{{ len . }} 个</span>
+    </div>
+    <div class="pub-list">
+      {{ range . }}
+      {{ partial "project-item.html" . }}
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
 
   {{ with .Content }}
   <div class="page-content projects-footnote-wrap">

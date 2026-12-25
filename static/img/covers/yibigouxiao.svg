@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="一笔勾销游戏界面示意">
+  <rect width="1600" height="1100" fill="#EEE9DF"/>
+  <g stroke="#D8D1C2" stroke-width="1">
+    <path d="M0 120H1600M0 980H1600M110 0V1100M1490 0V1100"/>
+  </g>
+  <text x="110" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 07</text>
+  <text x="1490" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">HARMONYOS · ORIGINAL GAME</text>
+
+  <!-- paper game board -->
+  <rect x="130" y="180" width="830" height="770" rx="34" fill="#F4ECDD" stroke="#D8CBB4" stroke-width="2"/>
+  <g stroke="#E6DBC7" stroke-width="1.5" opacity="0.8">
+    <line x1="200" y1="260" x2="242" y2="274"/><line x1="360" y1="330" x2="388" y2="312"/><line x1="520" y1="260" x2="566" y2="270"/>
+    <line x1="710" y1="320" x2="742" y2="338"/><line x1="880" y1="280" x2="910" y2="268"/><line x1="250" y1="620" x2="288" y2="630"/>
+    <line x1="390" y1="700" x2="424" y2="682"/><line x1="860" y1="620" x2="900" y2="632"/><line x1="770" y1="760" x2="808" y2="770"/>
+    <line x1="300" y1="820" x2="336" y2="808"/><line x1="650" y1="850" x2="690" y2="836"/>
+  </g>
+
+  <!-- HUD -->
+  <g>
+    <rect x="170" y="212" width="30" height="30" rx="6" fill="#C8392B"/><rect x="206" y="212" width="30" height="30" rx="6" fill="#C8392B"/>
+    <rect x="242" y="212" width="30" height="30" rx="6" fill="#C8392B"/><rect x="278" y="212" width="30" height="30" rx="6" fill="#C8392B"/>
+  </g>
+  <text x="560" y="236" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="22" font-weight="700" fill="#1C1A15">第 5 波</text>
+  <rect x="880" y="204" width="44" height="44" rx="8" fill="#FFFDF8" stroke="#1C1A15" stroke-width="2"/>
+  <text x="902" y="234" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="21" font-weight="700" fill="#1C1A15">歇</text>
+
+  <!-- ink hills -->
+  <path d="M130 800 C260 760 340 810 470 790 C620 766 720 818 830 790 C890 776 930 786 960 800 L960 950 L130 950 Z" fill="#E9DEC9"/>
+  <path d="M130 858 C250 830 360 870 500 850 C650 828 780 872 960 842 L960 950 L130 950 Z" fill="#DFD2B9" opacity="0.75"/>
+
+  <!-- tutorial pill -->
+  <rect x="330" y="284" width="390" height="52" rx="26" fill="#FFFDF8" stroke="#C8392B" stroke-width="2"/>
+  <text x="525" y="318" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="600" fill="#1C1A15">按住纸面，绕墨妖画个圈</text>
+
+  <!-- ink monsters -->
+  <g>
+    <g transform="translate(286 440)">
+      <ellipse cx="0" cy="0" rx="30" ry="25" fill="#1C1A15"/><path d="M-26 -8 C-44 -24 -48 -4 -32 4 Z" fill="#1C1A15"/>
+      <circle cx="-9" cy="-4" r="7" fill="#FFFDF8"/><circle cx="10" cy="-4" r="7" fill="#FFFDF8"/>
+      <circle cx="-8" cy="-4" r="3.2" fill="#1C1A15"/><circle cx="11" cy="-4" r="3.2" fill="#1C1A15"/>
+    </g>
+    <g transform="translate(402 366) scale(0.82)">
+      <ellipse cx="0" cy="0" rx="30" ry="25" fill="#1C1A15"/><path d="M26 -8 C44 -24 48 -4 32 4 Z" fill="#1C1A15"/>
+      <circle cx="-9" cy="-4" r="7" fill="#FFFDF8"/><circle cx="10" cy="-4" r="7" fill="#FFFDF8"/>
+      <circle cx="-8" cy="-4" r="3.2" fill="#1C1A15"/><circle cx="11" cy="-4" r="3.2" fill="#1C1A15"/>
+    </g>
+    <g transform="translate(510 470)">
+      <ellipse cx="0" cy="0" rx="32" ry="26" fill="#1C1A15"/><path d="M-28 -8 C-46 -24 -50 -4 -34 4 Z" fill="#1C1A15"/>
+      <circle cx="-10" cy="-4" r="7.5" fill="#FFFDF8"/><circle cx="10" cy="-4" r="7.5" fill="#FFFDF8"/>
+      <circle cx="-9" cy="-4" r="3.4" fill="#1C1A15"/><circle cx="11" cy="-4" r="3.4" fill="#1C1A15"/>
+    </g>
+    <g transform="translate(650 386) scale(0.9)">
+      <ellipse cx="0" cy="0" rx="30" ry="25" fill="#1C1A15"/><path d="M26 -8 C44 -24 48 -4 32 4 Z" fill="#1C1A15"/>
+      <circle cx="-9" cy="-4" r="7" fill="#FFFDF8"/><circle cx="10" cy="-4" r="7" fill="#FFFDF8"/>
+      <circle cx="-8" cy="-4" r="3.2" fill="#1C1A15"/><circle cx="11" cy="-4" r="3.2" fill="#1C1A15"/>
+    </g>
+    <g transform="translate(772 486)">
+      <ellipse cx="0" cy="0" rx="28" ry="24" fill="#1C1A15"/><path d="M24 -8 C40 -22 44 -4 30 4 Z" fill="#1C1A15"/>
+      <circle cx="-9" cy="-4" r="6.5" fill="#FFFDF8"/><circle cx="9" cy="-4" r="6.5" fill="#FFFDF8"/>
+      <circle cx="-8" cy="-4" r="3" fill="#1C1A15"/><circle cx="10" cy="-4" r="3" fill="#1C1A15"/>
+    </g>
+    <g transform="translate(866 362) scale(0.7)">
+      <ellipse cx="0" cy="0" rx="30" ry="25" fill="#1C1A15"/><path d="M-26 -8 C-44 -24 -48 -4 -32 4 Z" fill="#1C1A15"/>
+      <circle cx="-9" cy="-4" r="7" fill="#FFFDF8"/><circle cx="10" cy="-4" r="7" fill="#FFFDF8"/>
+      <circle cx="-8" cy="-4" r="3.2" fill="#1C1A15"/><circle cx="11" cy="-4" r="3.2" fill="#1C1A15"/>
+    </g>
+  </g>
+
+  <!-- drawn circle -->
+  <circle cx="560" cy="450" r="128" fill="none" stroke="#C8392B" stroke-width="5" stroke-dasharray="18 12" stroke-linecap="round"/>
+  <circle cx="560" cy="322" r="8" fill="#C8392B"/>
+  <path d="M560 322 C640 350 690 420 688 492" fill="none" stroke="#C8392B" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- bottom HUD -->
+  <text x="180" y="900" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#6E685D">墨量</text>
+  <rect x="230" y="888" width="180" height="10" rx="5" fill="#D8CBB4"/>
+  <rect x="230" y="888" width="130" height="10" rx="5" fill="#1C1A15"/>
+  <text x="180" y="926" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="14" fill="#8B8478">连笔 ×12　·　第 5 波　·　06 / 18 笔法</text>
+  <rect x="478" y="834" width="72" height="72" rx="10" fill="#C8392B"/>
+  <text x="514" y="884" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',serif" font-size="38" font-weight="700" fill="#FFFDF8">印</text>
+
+  <!-- right info -->
+  <text x="1010" y="226" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#7D766A">原创 · 新中式水墨动作肉鸽</text>
+  <text x="1010" y="322" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="76" font-weight="700" fill="#1C1A15">一笔勾销</text>
+  <text x="1010" y="370" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="21" fill="#6E685D">单指画圈，以笔封妖</text>
+  <rect x="1010" y="390" width="64" height="4" fill="#C8392B"/>
+
+  <!-- stats -->
+  <g>
+    <rect x="1010" y="436" width="214" height="126" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+    <text x="1034" y="506" font-family="'Fraunces','Georgia',serif" font-size="54" font-weight="600" fill="#1C1A15">18</text>
+    <text x="1110" y="488" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">门笔法</text>
+    <text x="1110" y="514" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">每局都有新组合</text>
+
+    <rect x="1244" y="436" width="214" height="126" rx="16" fill="#1C1A15"/>
+    <text x="1268" y="506" font-family="'Fraunces','Georgia',serif" font-size="54" font-weight="600" fill="#FFFFFF">4</text>
+    <text x="1336" y="488" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">张画卷</text>
+    <text x="1336" y="514" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#B9B2A5">四种水墨场景</text>
+
+    <rect x="1010" y="582" width="214" height="126" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+    <text x="1034" y="652" font-family="'Fraunces','Georgia',serif" font-size="54" font-weight="600" fill="#1C1A15">6</text>
+    <text x="1092" y="634" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">种墨妖</text>
+    <text x="1092" y="660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">每 5 波 Boss 墨鲲</text>
+
+    <rect x="1244" y="582" width="214" height="126" rx="16" fill="#F8F6F1" stroke="#E6E0D3" stroke-width="2"/>
+    <text x="1268" y="652" font-family="'Fraunces','Georgia',serif" font-size="54" font-weight="600" fill="#1C1A15">60</text>
+    <text x="1346" y="634" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">fps</text>
+    <text x="1346" y="660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">nova 16 Ultra 真机</text>
+  </g>
+
+  <!-- verification card -->
+  <rect x="1010" y="736" width="448" height="114" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1034" y="774" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">真机与自动化测试全部通过</text>
+  <text x="1034" y="812" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#1C1A15">31 / 31<span font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="500" fill="#6E685D"> 真机测试</span></text>
+  <text x="1414" y="812" text-anchor="end" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#C8392B">62 / 62<span font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="500" fill="#6E685D"> 无头测试</span></text>
+
+  <text x="1010" y="890" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">Canvas 2D 手绘渲染 · Web Audio 五声音阶合成</text>
+  <text x="1010" y="918" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">ArkWeb 本地加载 · 纯离线运行 · 1.1.0</text>
+
+  <text x="110" y="1025" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="32" font-weight="700" fill="#1C1A15">一笔勾销</text>
+  <text x="1490" y="1025" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#7D766A">宣纸、墨妖与朱砂印，一个原创的中式动作肉鸽</text>
+</svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="记账搭子应用界面示意">
+  <rect width="1600" height="1100" fill="#EEE9DF"/>
+  <g stroke="#D8D1C2" stroke-width="1">
+    <path d="M0 120H1600M0 980H1600M110 0V1100M1490 0V1100"/>
+  </g>
+  <text x="110" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 04</text>
+  <text x="1490" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">CROSS-PLATFORM · LEDGER</text>
+
+  <!-- phone -->
+  <rect x="150" y="170" width="460" height="790" rx="52" fill="#1C1A15"/>
+  <rect x="162" y="182" width="436" height="766" rx="42" fill="#F5F5F2"/>
+  <rect x="316" y="196" width="128" height="26" rx="13" fill="#1C1A15"/>
+  <text x="196" y="224" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#55504A">9:41</text>
+  <text x="548" y="224" text-anchor="end" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#55504A">5G　74%</text>
+
+  <text x="196" y="300" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="38" font-weight="700" fill="#1C1A15">记账搭子</text>
+  <text x="196" y="330" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#8B8478">12 月 18 日 · 周五</text>
+  <circle cx="526" cy="286" r="20" fill="#FFFFFF" stroke="#E2E0DA" stroke-width="2"/>
+  <path d="M526 276v20M516 286h20" stroke="#1C1A15" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- budget card -->
+  <rect x="186" y="360" width="388" height="226" rx="24" fill="#FFFFFF" stroke="#E6E3DB" stroke-width="2"/>
+  <text x="214" y="402" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">本月预计支出</text>
+  <text x="214" y="460" font-family="'Fraunces','Georgia',serif" font-size="50" font-weight="600" fill="#1C1A15">¥66.00</text>
+  <circle cx="514" cy="432" r="38" fill="none" stroke="#EDEBE5" stroke-width="9"/>
+  <path d="M514 394a38 38 0 1 1-33.5 19.8" fill="none" stroke="#2563EB" stroke-width="9" stroke-linecap="round"/>
+  <text x="514" y="438" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#1C1A15">66%</text>
+  <line x1="214" y1="480" x2="546" y2="480" stroke="#EEEBE4" stroke-width="2"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A" text-anchor="middle">
+    <text x="258" y="512" font-family="'Fraunces','Georgia',serif" font-size="22" font-weight="600" fill="#1C1A15">4 笔</text>
+    <text x="258" y="536">未来 30 天</text>
+    <text x="366" y="512" font-family="'Fraunces','Georgia',serif" font-size="22" font-weight="600" fill="#1C1A15">¥66.00</text>
+    <text x="366" y="536">30 天合计</text>
+    <text x="474" y="512" font-family="'Fraunces','Georgia',serif" font-size="22" font-weight="600" fill="#1C1A15">¥2.20</text>
+    <text x="474" y="536">日均</text>
+  </g>
+  <line x1="312" y1="500" x2="312" y2="540" stroke="#EEEBE4" stroke-width="2"/>
+  <line x1="420" y1="500" x2="420" y2="540" stroke="#EEEBE4" stroke-width="2"/>
+
+  <!-- two tiles -->
+  <rect x="186" y="602" width="187" height="96" rx="20" fill="#FFFFFF" stroke="#E6E3DB" stroke-width="2"/>
+  <circle cx="228" cy="650" r="24" fill="none" stroke="#4E9F55" stroke-width="6"/>
+  <text x="228" y="656" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#1C1A15">86</text>
+  <text x="266" y="644" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">订阅体检</text>
+  <text x="266" y="668" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">轻盈 · 可合并 1 个</text>
+
+  <rect x="387" y="602" width="187" height="96" rx="20" fill="#FFFFFF" stroke="#E6E3DB" stroke-width="2"/>
+  <rect x="404" y="626" width="48" height="48" rx="12" fill="#2563EB"/>
+  <text x="428" y="650" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">2026</text>
+  <text x="466" y="644" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">年度账单</text>
+  <text x="466" y="668" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7D766A">一年约 ¥792.00</text>
+
+  <!-- subscriptions -->
+  <text x="196" y="738" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#7D766A">所有订阅</text>
+  <text x="566" y="738" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8B8478">4 个</text>
+  <rect x="186" y="752" width="388" height="66" rx="18" fill="#FFFFFF" stroke="#E6E3DB" stroke-width="2"/>
+  <rect x="200" y="764" width="42" height="42" rx="12" fill="#F578A6"/>
+  <text x="221" y="792" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">哔</text>
+  <text x="256" y="780" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">哔哩哔哩大会员</text>
+  <text x="256" y="802" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#8B8478">27 天后扣费 · 每月</text>
+  <text x="556" y="790" text-anchor="end" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="18" font-weight="700" fill="#1C1A15">¥15.00</text>
+
+  <rect x="186" y="828" width="388" height="66" rx="18" fill="#FFFFFF" stroke="#E6E3DB" stroke-width="2"/>
+  <rect x="200" y="840" width="42" height="42" rx="12" fill="#C92027"/>
+  <circle cx="221" cy="861" r="12" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M221 853v8l6 4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="256" y="856" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1C1A15">网易云音乐黑胶</text>
+  <text x="256" y="878" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#8B8478">27 天后扣费 · 每月</text>
+  <text x="556" y="866" text-anchor="end" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="18" font-weight="700" fill="#1C1A15">¥15.00</text>
+  <rect x="320" y="922" width="120" height="6" rx="3" fill="#D8D1C2"/>
+
+  <!-- right headline -->
+  <text x="680" y="250" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#7D766A">订阅、续费、流水，一本账</text>
+  <text x="680" y="356" font-family="'Fraunces','Georgia',serif" font-size="92" font-weight="600" fill="#1C1A15">1.2.1</text>
+  <text x="920" y="312" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="28" font-weight="700" fill="#1C1A15">HarmonyOS</text>
+  <text x="920" y="350" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#6E685D">原生版 · Flutter Android / iOS</text>
+  <rect x="920" y="366" width="56" height="4" fill="#2563EB"/>
+
+  <!-- feature cards -->
+  <rect x="680" y="432" width="384" height="206" rx="18" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="708" y="476" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="24" font-weight="700" fill="#1C1A15">一句话记账</text>
+  <text x="708" y="504" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">说一句，就记好一笔</text>
+  <rect x="708" y="526" width="328" height="48" rx="16" fill="#F1EDE5"/>
+  <text x="726" y="557" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#55504A">昨天便利店 12 元</text>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#2563EB">
+    <rect x="708" y="588" width="70" height="30" rx="15" fill="#E8F0FF"/><text x="743" y="608" text-anchor="middle">昨天</text>
+    <rect x="786" y="588" width="84" height="30" rx="15" fill="#E8F0FF"/><text x="828" y="608" text-anchor="middle">便利店</text>
+    <rect x="878" y="588" width="72" height="30" rx="15" fill="#1C1A15"/><text x="914" y="608" text-anchor="middle" fill="#FFFFFF">¥12</text>
+  </g>
+
+  <rect x="1084" y="432" width="406" height="206" rx="18" fill="#1C1A15"/>
+  <rect x="1112" y="460" width="42" height="34" rx="8" fill="none" stroke="#2563EB" stroke-width="3"/>
+  <path d="M1121 460v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+  <text x="1112" y="538" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="26" font-weight="700" fill="#FFFFFF">本机 AI 解析</text>
+  <text x="1112" y="570" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#B9B2A5">账单留在设备里，不上传云端</text>
+  <rect x="1112" y="592" width="76" height="4" fill="#2563EB"/>
+  <text x="1420" y="614" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8B8478">local first</text>
+
+  <rect x="680" y="658" width="384" height="206" rx="18" fill="#F8F6F1" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="708" y="702" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="24" font-weight="700" fill="#1C1A15">续费日历</text>
+  <text x="708" y="730" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">知道下一笔什么时候扣</text>
+  <g>
+    <rect x="708" y="752" width="44" height="70" rx="12" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="730" y="778" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#8B8478">一</text><text x="730" y="802" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#1C1A15">15</text>
+    <rect x="760" y="752" width="44" height="70" rx="12" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="782" y="778" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#8B8478">二</text><text x="782" y="802" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#1C1A15">16</text>
+    <rect x="812" y="752" width="44" height="70" rx="12" fill="#2563EB"/><text x="834" y="778" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#DCE7FF">三</text><text x="834" y="802" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">17</text>
+    <rect x="864" y="752" width="44" height="70" rx="12" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="886" y="778" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#8B8478">四</text><text x="886" y="802" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#1C1A15">18</text>
+    <rect x="916" y="752" width="44" height="70" rx="12" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="938" y="778" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#8B8478">五</text><text x="938" y="802" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#1C1A15">19</text>
+    <circle cx="834" cy="840" r="4" fill="#2563EB"/>
+    <text x="850" y="846" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#6E685D">17 日 · 网易云音乐 ¥15</text>
+  </g>
+
+  <rect x="1084" y="658" width="406" height="206" rx="18" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1112" y="702" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="24" font-weight="700" fill="#1C1A15">多账本 · 资产对账</text>
+  <text x="1112" y="730" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">日常 / 旅行 / 装修，各记各的</text>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#55504A">
+    <rect x="1112" y="752" width="100" height="42" rx="21" fill="#F1EDE5"/><text x="1162" y="779" text-anchor="middle">日常</text>
+    <rect x="1222" y="752" width="100" height="42" rx="21" fill="#F1EDE5"/><text x="1272" y="779" text-anchor="middle">旅行</text>
+    <rect x="1332" y="752" width="100" height="42" rx="21" fill="#F1EDE5"/><text x="1382" y="779" text-anchor="middle">装修</text>
+  </g>
+  <rect x="1112" y="810" width="350" height="38" rx="12" fill="#F8F6F1"/>
+  <text x="1128" y="835" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#6E685D">账户余额</text>
+  <text x="1446" y="835" text-anchor="end" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="15" font-weight="700" fill="#1C1A15">¥3,240.00</text>
+
+  <text x="110" y="1025" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="32" font-weight="700" fill="#1C1A15">记账搭子 · 订阅账本</text>
+  <text x="1490" y="1025" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#7D766A">一本会提醒你、也会陪你坚持的账</text>
+</svg>
