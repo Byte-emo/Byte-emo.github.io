@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="领地跑者 Territory Run 应用界面示意">
+  <defs>
+    <clipPath id="territory-map-clip"><rect x="130" y="186" width="820" height="770" rx="28"/></clipPath>
+  </defs>
+  <rect width="1600" height="1100" fill="#EEE9DF"/>
+  <g stroke="#D8D1C2" stroke-width="1">
+    <path d="M0 120H1600M0 980H1600M110 0V1100M1490 0V1100"/>
+  </g>
+  <text x="110" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 12</text>
+  <text x="1490" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">HARMONYOS · RUNNING</text>
+
+  <!-- map card -->
+  <rect x="130" y="186" width="820" height="770" rx="28" fill="#F8F6F1"/>
+  <g clip-path="url(#territory-map-clip)">
+    <rect x="130" y="186" width="820" height="770" fill="#F8F6F1"/>
+    <!-- river -->
+    <path d="M130 446 C280 474 360 406 520 436 C680 466 760 424 950 362 L950 424 C780 490 680 524 520 496 C360 468 260 534 130 506 Z" fill="#DDE9F2"/>
+    <!-- park blocks -->
+    <g fill="#E9E4D9">
+      <rect x="190" y="236" width="164" height="118" rx="10"/>
+      <rect x="402" y="236" width="128" height="118" rx="10"/>
+      <rect x="574" y="250" width="166" height="104" rx="10"/>
+      <rect x="790" y="226" width="132" height="128" rx="10"/>
+      <rect x="186" y="552" width="132" height="136" rx="10"/>
+      <rect x="608" y="664" width="142" height="104" rx="10"/>
+      <rect x="794" y="672" width="126" height="110" rx="10"/>
+      <rect x="382" y="796" width="112" height="112" rx="10"/>
+    </g>
+    <!-- roads -->
+    <g stroke="#E5DFD3" stroke-width="18" fill="none">
+      <path d="M176 376H930M176 616H930M176 782H930M300 200V940M452 200V940M706 200V940M862 200V940"/>
+    </g>
+    <g stroke="#FFFFFF" stroke-width="12" fill="none">
+      <path d="M176 376H930M176 616H930M176 782H930M300 200V940M452 200V940M706 200V940M862 200V940"/>
+    </g>
+    <!-- claimed territory -->
+    <path d="M260 800 C240 700 280 630 370 625 C470 620 450 510 540 500 C630 490 670 400 760 405 C850 410 900 500 890 590 C880 690 810 710 740 730 C650 754 640 830 560 850 C470 874 280 884 260 800 Z" fill="#2563EB" fill-opacity="0.13"/>
+    <!-- route -->
+    <path d="M260 800 C240 700 280 630 370 625 C470 620 450 510 540 500 C630 490 670 400 760 405 C850 410 900 500 890 590 C880 690 810 710 740 730 C650 754 640 830 560 850 C470 874 280 884 260 800 Z" fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="260" cy="800" r="14" fill="#FFFFFF"/>
+    <circle cx="260" cy="800" r="8" fill="#2563EB"/>
+    <circle cx="560" cy="850" r="14" fill="#FFFFFF"/>
+    <circle cx="560" cy="850" r="7" fill="#1C1A15"/>
+    <!-- small markers -->
+    <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#6E685D">
+      <rect x="640" y="560" width="102" height="34" rx="10" fill="#FFFFFF" stroke="#E6E0D3"/><text x="658" y="582">2 km · 12:08</text>
+      <rect x="342" y="664" width="102" height="34" rx="10" fill="#FFFFFF" stroke="#E6E0D3"/><text x="360" y="686">1 km · 05:58</text>
+    </g>
+  </g>
+  <rect x="130" y="186" width="820" height="770" rx="28" fill="none" stroke="#E6E0D3" stroke-width="2"/>
+
+  <!-- map chrome -->
+  <rect x="164" y="214" width="208" height="44" rx="22" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="184" y="242" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#1C1A15">晨跑路线 · 05</text>
+  <text x="342" y="242" text-anchor="end" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="13" fill="#8B8478">6:12</text>
+  <circle cx="912" cy="236" r="22" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <path d="M912 222l7 16-7-4-7 4z" fill="#2563EB"/>
+  <circle cx="912" cy="236" r="9" fill="none" stroke="#1C1A15" stroke-width="1.5"/>
+
+  <!-- stats overlay -->
+  <rect x="260" y="828" width="548" height="92" rx="24" fill="#1C1A15"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">
+    <text x="348" y="872" font-family="'Fraunces','Georgia',serif" font-size="30" font-weight="600" fill="#FFFFFF">3.21<span font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#B9B2A5"> km</span></text>
+    <text x="348" y="898" font-size="13" fill="#B9B2A5">本次距离</text>
+    <text x="534" y="872" font-family="'Fraunces','Georgia',serif" font-size="30" font-weight="600" fill="#FFFFFF">0.48<span font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#B9B2A5"> km²</span></text>
+    <text x="534" y="898" font-size="13" fill="#B9B2A5">新增领地</text>
+    <text x="720" y="872" font-family="'Fraunces','Georgia',serif" font-size="30" font-weight="600" fill="#FFFFFF">5'42"</text>
+    <text x="720" y="898" font-size="13" fill="#B9B2A5">平均配速</text>
+  </g>
+  <line x1="438" y1="848" x2="438" y2="898" stroke="#3A3730" stroke-width="2"/>
+  <line x1="628" y1="848" x2="628" y2="898" stroke="#3A3730" stroke-width="2"/>
+
+  <!-- right info -->
+  <text x="1010" y="230" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#7D766A">把每一次跑步，变成一块领地</text>
+  <text x="1010" y="324" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="72" font-weight="700" fill="#1C1A15">领地跑者</text>
+  <text x="1010" y="372" font-family="'Fraunces','Georgia',serif" font-size="34" font-weight="600" fill="#2563EB">Territory Run</text>
+  <text x="1010" y="414" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#6E685D">从 GPS 轨迹到可结算领地，跑完就知道自己覆盖了哪里。</text>
+  <rect x="1010" y="434" width="64" height="4" fill="#2563EB"/>
+
+  <!-- algorithm chain -->
+  <rect x="1010" y="472" width="480" height="310" rx="18" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1036" y="514" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="22" font-weight="700" fill="#1C1A15">一条几何算法链</text>
+  <text x="1464" y="514" text-anchor="end" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="13" fill="#8B8478">6 geometry files</text>
+  <line x1="1036" y1="532" x2="1464" y2="532" stroke="#EEE9DF" stroke-width="2"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#55504A">
+    <rect x="1036" y="550" width="198" height="54" rx="12" fill="#F8F6F1"/><text x="1056" y="584"><tspan font-family="'Instrument Sans','PingFang SC',sans-serif" font-weight="700" fill="#2563EB">01</tspan>　GPS 清洗</text>
+    <rect x="1250" y="550" width="214" height="54" rx="12" fill="#F8F6F1"/><text x="1270" y="584"><tspan font-family="'Instrument Sans','PingFang SC',sans-serif" font-weight="700" fill="#2563EB">02</tspan>　DP 抽稀</text>
+    <rect x="1036" y="616" width="198" height="54" rx="12" fill="#F8F6F1"/><text x="1056" y="650"><tspan font-family="'Instrument Sans','PingFang SC',sans-serif" font-weight="700" fill="#2563EB">03</tspan>　闭环检测</text>
+    <rect x="1250" y="616" width="214" height="54" rx="12" fill="#F8F6F1"/><text x="1270" y="650"><tspan font-family="'Instrument Sans','PingFang SC',sans-serif" font-weight="700" fill="#2563EB">04</tspan>　栅格化</text>
+    <rect x="1036" y="682" width="198" height="54" rx="12" fill="#F8F6F1"/><text x="1056" y="716"><tspan font-family="'Instrument Sans','PingFang SC',sans-serif" font-weight="700" fill="#2563EB">05</tspan>　差集计算</text>
+    <rect x="1250" y="682" width="214" height="54" rx="12" fill="#1C1A15"/><text x="1270" y="716" fill="#FFFFFF"><tspan font-family="'Instrument Sans','PingFang SC',sans-serif" font-weight="700" fill="#7DA2FF">06</tspan>　面积结算</text>
+  </g>
+
+  <!-- meta cards -->
+  <rect x="1010" y="806" width="150" height="112" rx="16" fill="#F8F6F1" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1034" y="856" font-family="'Fraunces','Georgia',serif" font-size="44" font-weight="600" fill="#1C1A15">8</text>
+  <text x="1034" y="884" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A">个页面</text>
+
+  <rect x="1174" y="806" width="150" height="112" rx="16" fill="#1C1A15"/>
+  <text x="1198" y="854" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">v1.0.0</text>
+  <text x="1198" y="884" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#B9B2A5">编译通过</text>
+
+  <rect x="1338" y="806" width="152" height="112" rx="16" fill="#F8F6F1" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1362" y="852" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="21" font-weight="700" fill="#1C1A15">真机验证</text>
+  <text x="1362" y="884" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A">进行中 · 待完善</text>
+
+  <text x="110" y="1025" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="32" font-weight="700" fill="#1C1A15">领地跑者 Territory Run</text>
+  <text x="1490" y="1025" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#7D766A">跑过的路，长成自己的版图</text>
+</svg>

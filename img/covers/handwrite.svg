@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="Handwrite 手写纸页界面示意">
+  <rect width="1600" height="1100" fill="#EEE9DF"/>
+  <g stroke="#D8D1C2" stroke-width="1">
+    <path d="M0 120H1600M0 980H1600M110 0V1100M1490 0V1100"/>
+  </g>
+  <text x="110" y="92" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#8B8478">SELECTED PROJECT · 05</text>
+  <text x="1490" y="92" text-anchor="end" font-family="'Instrument Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#2563EB">HARMONYOS · DOCUMENT</text>
+
+  <!-- paper sheet -->
+  <rect x="126" y="182" width="678" height="782" rx="10" fill="#D8D1C2" opacity="0.55"/>
+  <g transform="rotate(-1.2 460 570)">
+    <rect x="120" y="176" width="678" height="782" rx="10" fill="#FFFDF8" stroke="#D8D1C2" stroke-width="2"/>
+    <text x="168" y="226" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#8B8478">第 1 页 / 共 3 页　·　A4 横线本</text>
+    <text x="672" y="226" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#2563EB">2026.12</text>
+    <text x="168" y="302" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" font-size="46" font-weight="700" fill="#1C1A15">把每一次提笔，</text>
+    <text x="168" y="364" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" font-size="46" font-weight="700" fill="#1C1A15">都留在纸上。</text>
+    <line x1="168" y1="396" x2="732" y2="396" stroke="#2563EB" stroke-width="3"/>
+    <g font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" font-size="25" fill="#2E2C27">
+      <text x="168" y="460">把 Word、PDF、电子书和网页，</text>
+      <text x="168" y="508">变成一页带着墨迹的手写稿。</text>
+      <text x="168" y="580">有笔压，有倾斜，有涂改，</text>
+      <text x="168" y="628">也有一点点只属于手写的随意。</text>
+      <text x="168" y="700">41 款字体、24 种纸张版式，</text>
+      <text x="168" y="748">30 种纸张材质、39 种墨色。</text>
+      <text x="168" y="820">导出 PDF、图片、长图或 ZIP，</text>
+      <text x="168" y="868">把纸页分享给朋友。</text>
+    </g>
+    <g stroke="#D8D1C2" stroke-width="1" opacity="0.55">
+      <line x1="168" y1="536" x2="732" y2="536"/>
+      <line x1="168" y1="656" x2="732" y2="656"/>
+      <line x1="168" y1="776" x2="732" y2="776"/>
+    </g>
+    <g transform="rotate(4 696 862)">
+      <rect x="664" y="830" width="64" height="64" rx="4" fill="none" stroke="#C8392B" stroke-width="3"/>
+      <text x="696" y="856" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',serif" font-size="19" font-weight="700" fill="#C8392B">手</text>
+      <text x="696" y="882" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',serif" font-size="19" font-weight="700" fill="#C8392B">写</text>
+    </g>
+    <text x="459" y="924" text-anchor="middle" font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="14" fill="#8B8478">— 1 —</text>
+  </g>
+
+  <!-- right info -->
+  <text x="860" y="218" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#7D766A">鸿蒙原生复刻与扩展 · 开源 handwrite-app</text>
+  <text x="860" y="304" font-family="'Fraunces','Georgia',serif" font-size="78" font-weight="600" fill="#1C1A15">Handwrite</text>
+  <text x="860" y="354" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="32" font-weight="700" fill="#1C1A15">手写纸页</text>
+  <rect x="860" y="374" width="64" height="4" fill="#2563EB"/>
+
+  <!-- stats 2x2 -->
+  <rect x="860" y="414" width="286" height="142" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="886" y="482" font-family="'Fraunces','Georgia',serif" font-size="58" font-weight="600" fill="#1C1A15">41</text>
+  <text x="974" y="462" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#1C1A15">款手写字体</text>
+  <text x="974" y="492" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A">32 英文 + 9 中文</text>
+
+  <rect x="1164" y="414" width="286" height="142" rx="16" fill="#1C1A15"/>
+  <text x="1190" y="482" font-family="'Fraunces','Georgia',serif" font-size="58" font-weight="600" fill="#FFFFFF">24</text>
+  <text x="1272" y="462" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">种纸张版式</text>
+  <text x="1272" y="492" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#B9B2A5">30 种纸张材质</text>
+
+  <rect x="860" y="574" width="286" height="142" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="886" y="642" font-family="'Fraunces','Georgia',serif" font-size="58" font-weight="600" fill="#1C1A15">39</text>
+  <text x="974" y="622" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#1C1A15">种墨色</text>
+  <text x="974" y="650" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">20 种笔型</text>
+  <text x="974" y="674" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8B8478">从 0.38 到美工钢笔</text>
+
+  <rect x="1164" y="574" width="286" height="142" rx="16" fill="#F8F6F1" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="1190" y="642" font-family="'Fraunces','Georgia',serif" font-size="58" font-weight="600" fill="#1C1A15">20+</text>
+  <text x="1296" y="622" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#1C1A15">种导入格式</text>
+  <text x="1296" y="652" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A">PDF · Office · EPUB</text>
+
+  <!-- export bar -->
+  <rect x="860" y="742" width="590" height="92" rx="16" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/>
+  <text x="884" y="778" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">多格式导出</text>
+  <g font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#55504A" text-anchor="middle">
+    <rect x="884" y="790" width="60" height="30" rx="8" fill="#F1EDE5"/><text x="914" y="810">PDF</text>
+    <rect x="952" y="790" width="60" height="30" rx="8" fill="#F1EDE5"/><text x="982" y="810">JPG</text>
+    <rect x="1020" y="790" width="60" height="30" rx="8" fill="#F1EDE5"/><text x="1050" y="810">PNG</text>
+    <rect x="1088" y="790" width="70" height="30" rx="8" fill="#F1EDE5"/><text x="1123" y="810">长图</text>
+    <rect x="1166" y="790" width="60" height="30" rx="8" fill="#F1EDE5"/><text x="1196" y="810">ZIP</text>
+    <rect x="1234" y="790" width="60" height="30" rx="8" fill="#E8F0FF"/><text x="1264" y="810" fill="#2563EB">TXT</text>
+  </g>
+  <text x="1424" y="810" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7D766A">6 种格式</text>
+
+  <!-- tech pills -->
+  <g font-family="'Instrument Sans','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#55504A" text-anchor="middle">
+    <rect x="860" y="858" width="132" height="38" rx="19" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="926" y="883">PDFKit</text>
+    <rect x="1002" y="858" width="162" height="38" rx="19" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="1083" y="883">CoreVisionKit</text>
+    <rect x="1174" y="858" width="160" height="38" rx="19" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="1254" y="883">ArkGraphics2D</text>
+    <rect x="1344" y="858" width="106" height="38" rx="19" fill="#FFFFFF" stroke="#E6E0D3" stroke-width="2"/><text x="1397" y="883">沉浸光感</text>
+  </g>
+  <text x="860" y="930" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7D766A">手机 / 平板 / 2in1 · 深色模式 · 1.2.1 审核中</text>
+
+  <text x="110" y="1025" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="32" font-weight="700" fill="#1C1A15">Handwrite · 手写纸页</text>
+  <text x="1490" y="1025" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#7D766A">让每一份文字，都有落笔的温度</text>
+</svg>
