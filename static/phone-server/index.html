@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="手机小服务器静态展示页，托管在 GitHub Pages。">
+<title>我的手机小服务器</title>
+<style>
+  :root{
+    --bg:#050912;--panel:rgba(12,24,45,.82);--line:rgba(96,158,255,.22);
+    --text:#e8f1ff;--muted:#93a9cc;--cyan:#3fe3ff;--violet:#a98bff;--green:#4ade80;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;min-height:100vh;color:var(--text);
+    background:
+      radial-gradient(900px 520px at 10% -10%,rgba(21,53,107,.95) 0%,transparent 60%),
+      radial-gradient(760px 480px at 100% 0%,rgba(58,28,102,.9) 0%,transparent 55%),
+      radial-gradient(700px 500px at 50% 115%,rgba(11,75,85,.55) 0%,transparent 60%),
+      var(--bg);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    padding:28px 18px 52px;
+  }
+  .wrap{max-width:860px;margin:0 auto}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:1.5px;color:#a9bfdf}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 14px rgba(74,222,128,.8)}
+  .pill{font-size:12px;color:#8fe8ff;border:1px solid rgba(63,227,255,.3);background:rgba(63,227,255,.08);padding:6px 12px;border-radius:999px;white-space:nowrap}
+  .hero{padding:6px 0 24px}
+  .hero .tag{display:inline-block;font-size:12px;letter-spacing:1.8px;color:#7ee8ff;border:1px solid rgba(63,227,255,.28);background:rgba(63,227,255,.07);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+  h1{margin:0 0 14px;font-size:clamp(28px,6vw,44px);line-height:1.22;letter-spacing:.5px}
+  h1 span{background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{margin:0;color:var(--muted);font-size:15px;line-height:1.9;max-width:720px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .card{
+    position:relative;overflow:hidden;padding:18px;border-radius:18px;
+    background:linear-gradient(165deg,rgba(18,33,62,.9),rgba(8,15,30,.94));
+    border:1px solid var(--line);box-shadow:0 16px 36px rgba(0,0,0,.28);
+  }
+  .card::after{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,rgba(63,227,255,.45),transparent)}
+  .card .ico{font-size:20px;line-height:1;margin-bottom:12px}
+  .card h2{margin:0 0 8px;font-size:16px;font-weight:650}
+  .card p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.8}
+  .tagline{display:inline-block;margin-top:12px;font-size:12px;color:#9fe9ff;background:rgba(63,227,255,.08);border:1px solid rgba(63,227,255,.2);padding:4px 9px;border-radius:999px}
+  .note{margin-top:16px;padding:16px 18px;border-radius:16px;border:1px dashed rgba(96,158,255,.26);background:rgba(8,15,30,.52);color:var(--muted);font-size:13px;line-height:1.85}
+  .note strong{color:#cfe2ff;font-weight:600}
+  .footer{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;color:#62799e;font-size:12px}
+  .footer a{color:#8fb8ff;text-decoration:none}
+  .footer a:hover{text-decoration:underline}
+  @media (max-width:640px){
+    body{padding:22px 14px 42px}
+    .grid{grid-template-columns:1fr}
+    .top{align-items:flex-start;flex-direction:column}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><span class="dot"></span>PHONE SERVER · 静态展示页</div>
+    <div class="pill">HTML / CSS / JS · GitHub Pages</div>
+  </div>
+
+  <section class="hero">
+    <span class="tag">MY LITTLE PHONE SERVER</span>
+    <h1>一台手机，<br>也能变成<span>随身小服务器</span></h1>
+    <p class="lead">这里是手机小服务器的公开展示页。页面本身是纯静态网站，托管在 GitHub Pages，任何拿到链接的人都可以直接打开；手机上的服务器控制台保持私有，不对外暴露。</p>
+  </section>
+
+  <section class="grid" aria-label="功能介绍">
+    <article class="card">
+      <div class="ico">📱</div>
+      <h2>手机变身服务器</h2>
+      <p>基于 Termux + Python 在手机上运行轻量 Web 服务，免 root，日常待机也能持续在线。</p>
+      <span class="tagline">轻量 · 免 root</span>
+    </article>
+    <article class="card">
+      <div class="ico">📄</div>
+      <h2>静态网站托管</h2>
+      <p>支持 HTML、CSS、JavaScript 和图片等静态资源，入口为页面根目录的 index.html。</p>
+      <span class="tagline">纯静态 · 无后端依赖</span>
+    </article>
+    <article class="card">
+      <div class="ico">🛡️</div>
+      <h2>控制台不公开</h2>
+      <p>对外只展示本静态页面；设备状态、文件管理、便签和系统接口仅在手机本机或私有通道访问。</p>
+      <span class="tagline">公开展示 · 私有管理</span>
+    </article>
+    <article class="card">
+      <div class="ico">🔗</div>
+      <h2>随时分享链接</h2>
+      <p>把网页托管在 GitHub Pages 后，只需发送一个网址，别人用手机或电脑浏览器都能直接打开。</p>
+      <span class="tagline">跨设备 · 即点即看</span>
+    </article>
+  </section>
+
+  <div class="note">
+    <strong>说明：</strong>当前页面为临时公开展示版，托管在 GitHub Pages 上；手机上的 PhoneServer 控制台没有开放到公网。后续如果需要展示自己的完整作品，只需要替换这个静态页面里的内容即可。
+  </div>
+
+  <div class="footer">
+    <span>PhoneServer · 静态公开展示页</span>
+    <a href="https://github.com/Byte-emo" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
+</body>
+</html>
